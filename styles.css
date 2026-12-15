@@ -1,0 +1,1147 @@
+/* css styles */
+/* =================================
+   WEB DEVELOPMENT 101
+   Global design variables
+   ================================= */
+
+:root {
+  --forest: #294B40;
+  --sage: #819C82;
+  --soft-sage: #CBD9C5;
+  --cream: #F7F4EC;
+  --sand: #D8B88C;
+
+  --text-dark: #29332D;
+  --text-muted: #59635B;
+  --white: #FFFFFF;
+
+  --font-heading: Georgia, serif;
+  --font-body: "Segoe UI", Arial, sans-serif;
+}
+
+/* =================================
+   Global typography and styling
+   ================================= */
+
+body {
+  background-color: var(--cream);
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--forest);
+  font-weight: 600;
+}
+
+a {
+  color: var(--forest);
+}
+
+a:hover {
+  color: var(--text-muted);
+}
+
+.navbar {
+  font-family: var(--font-body);
+}
+
+.navbar-title {
+  font-weight: 600;
+}
+
+/* =================================
+   Homepage hero section
+   ================================= */
+
+.course-hero {
+  background-color: var(--soft-sage);
+  padding: 60px 40px;
+  border-radius: 16px;
+  margin: 30px auto;
+  max-width: 1100px;
+}
+
+.course-hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  max-width: 750px;
+  border-bottom: none;
+}
+
+.course-hero p {
+  max-width: 650px;
+  color: var(--text-muted);
+}
+
+.hero-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--forest);
+  margin-bottom: 20px;
+}
+
+.course-button {
+  display: inline-block;
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.course-button:hover {
+  background-color: var(--text-dark);
+  color: var(--white);
+}
+
+/* =================================
+   Course statistics
+   ================================= */
+
+.course-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--soft-sage);
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.stat-label {
+  display: block;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* =================================
+   Course overview
+   ================================= */
+
+.course-overview {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.course-overview > p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+/* Module grid */
+
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Individual module cards */
+
+.module-card {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 12px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.module-card h3 {
+  font-size: 1.4rem;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.module-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.module-number {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--forest);
+}
+
+.module-duration {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+/* Hover effect */
+
+.module-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(41, 75, 64, 0.12);
+}
+
+/* =================================
+   Responsive design
+   ================================= */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+  .module-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .course-hero h1 {
+    font-size: 2.5rem;
+  }
+
+}
+
+/* Mobile phones */
+
+@media (max-width: 600px) {
+
+  .module-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-hero {
+    padding: 30px 20px;
+  }
+
+  .course-hero h1 {
+    font-size: 2rem;
+  }
+
+  .course-stats {
+    gap: 10px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+  }
+
+}
+
+/* =================================
+   Lesson page components
+   ================================= */
+
+.lesson-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--soft-sage);
+}
+
+/* Learning objectives */
+
+.learning-objectives {
+  background-color: #E4ECE3;
+  border-left: 5px solid var(--sage);
+  border-radius: 8px;
+  padding: 20px 25px;
+  margin: 25px 0;
+}
+
+.learning-objectives h2 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  border-bottom: none;
+}
+
+/* Lesson summary */
+
+.lesson-summary {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin: 30px 0;
+}
+
+.lesson-summary h2 {
+  font-size: 1.4rem;
+  margin-top: 0;
+  border-bottom: none;
+}
+
+/* Course sidebar */
+
+.sidebar {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+
+.sidebar-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.sidebar-item-text {
+  line-height: 1.5;
+}
+
+/* =================================
+   Clickable module cards
+   ================================= */
+
+.module-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.module-link:hover {
+  text-decoration: none;
+  color: inherit;
+  border-color: var(--sage);
+}
+
+.module-link:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 4px;
+}
+
+.module-action {
+  color: var(--forest);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* =================================
+   Interactive coding playground
+   ================================= */
+
+.coding-playground {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 30px auto;
+  max-width: 1100px;
+}
+
+/* Playground header */
+
+.playground-header {
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.playground-header h3 {
+  color: var(--white);
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+/* Reset button */
+
+.reset-code {
+  background-color: transparent;
+  color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 6px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.reset-code:hover {
+  background-color: var(--white);
+  color: var(--forest);
+}
+
+/* Playground layout */
+
+.playground-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.editor-panel,
+.preview-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.coding-playground label {
+  font-weight: 600;
+  color: var(--forest);
+  font-size: 0.9rem;
+}
+
+/* Code editors */
+
+.html-editor,
+.css-editor {
+  width: 100%;
+  min-height: 180px;
+  padding: 15px;
+  border: 1px solid var(--soft-sage);
+  border-radius: 8px;
+
+  background-color: #26332D;
+  color: #E4ECE3;
+
+  font-family: Consolas, Monaco, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+
+  resize: vertical;
+  tab-size: 2;
+}
+
+/* Live preview */
+
+.live-preview {
+  width: 100%;
+  flex: 1;
+  min-height: 400px;
+  background-color: white;
+  border: 1px solid var(--soft-sage);
+  border-radius: 8px;
+}
+
+/* Keyboard accessibility */
+
+.coding-playground textarea:focus-visible,
+.reset-code:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 3px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+  .playground-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .live-preview {
+    min-height: 250px;
+  }
+}
+
+/* =================================
+   Interactive lesson quizzes
+   ================================= */
+
+.lesson-quiz {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 30px 0;
+}
+
+/* Quiz header */
+
+.quiz-header {
+  background-color: var(--forest);
+  padding: 15px 25px;
+}
+
+.quiz-header h3 {
+  color: var(--white);
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+/* Quiz content */
+
+.quiz-body {
+  padding: 25px;
+}
+
+.quiz-question {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.quiz-question legend {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--forest);
+  margin-bottom: 20px;
+}
+
+/* Answer options */
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 15px;
+  margin-bottom: 10px;
+
+  border: 1px solid var(--soft-sage);
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quiz-option:hover {
+  background-color: var(--cream);
+}
+
+.quiz-option input {
+  accent-color: var(--forest);
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.quiz-option:has(input:checked) {
+  background-color: #E4ECE3;
+  border-color: var(--sage);
+}
+
+/* Quiz buttons */
+
+.check-answer,
+.reset-quiz {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.check-answer {
+  background-color: var(--forest);
+  color: var(--white);
+  border: 1px solid var(--forest);
+}
+
+.check-answer:hover {
+  background-color: var(--text-dark);
+}
+
+.reset-quiz {
+  background-color: transparent;
+  color: var(--forest);
+  border: 1px solid var(--sage);
+}
+
+.reset-quiz:hover {
+  background-color: var(--cream);
+}
+
+/* Feedback messages */
+
+.quiz-feedback {
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.quiz-feedback.correct {
+  background-color: #E4ECE3;
+  border-left: 4px solid #527A58;
+  color: #294B40;
+}
+
+.quiz-feedback.incorrect {
+  background-color: #F5E9D6;
+  border-left: 4px solid #B88A49;
+  color: #654638;
+}
+
+/* =================================
+   Lesson completion
+   ================================= */
+
+.lesson-completion {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 12px;
+  padding: 30px;
+  margin: 40px 0;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.lesson-completion h3 {
+  color: var(--forest);
+  margin-top: 0;
+}
+
+.complete-lesson {
+  background-color: var(--forest);
+  color: var(--white);
+  border: 1px solid var(--forest);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.complete-lesson:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.completion-message {
+  margin-top: 15px;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: var(--forest);
+}
+
+/* Completed lesson state */
+
+.lesson-completion.completed {
+  background-color: #E4ECE3;
+  border-color: #819C82;
+}
+
+.lesson-completion.completed .complete-lesson {
+  background-color: transparent;
+  color: var(--forest);
+}
+
+/* =================================
+   Course progress dashboard
+   ================================= */
+
+.course-dashboard {
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 35px;
+  border-radius: 14px;
+  margin: 40px 0;
+}
+
+.dashboard-eyebrow {
+  color: #CBD9C5;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.course-dashboard h2 {
+  color: var(--white);
+  border: none;
+  margin: 15px 0;
+  font-size: 2rem;
+}
+
+#dashboard-message {
+  color: #E4ECE3;
+}
+
+/* Progress statistics */
+
+.dashboard-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+#course-percentage {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+#course-lesson-count {
+  color: #E4ECE3;
+  font-size: 0.95rem;
+}
+
+/* Progress bar */
+
+.course-progress-track {
+  background-color: rgba(255, 255, 255, 0.2);
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0 25px;
+}
+
+#course-progress-fill {
+  background-color: #CBD9C5;
+  width: 0%;
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+/* Next lesson */
+
+.dashboard-next {
+  background-color: #E4ECE3;
+  color: var(--forest);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.dashboard-next-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.dashboard-next h3 {
+  color: var(--forest);
+  margin: 10px 0;
+}
+
+#continue-learning {
+  display: inline-block;
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#continue-learning:hover {
+  opacity: 0.85;
+}
+
+#continue-learning[hidden] {
+  display: none;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+
+  .course-dashboard {
+    padding: 22px;
+  }
+
+  .dashboard-next {
+    padding: 18px;
+  }
+
+}
+
+/* =================================
+   Individual module progress
+   ================================= */
+
+.module-progress {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--soft-sage);
+}
+
+.module-progress-track {
+  background-color: #E4ECE3;
+  height: 7px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.module-progress-fill {
+  background-color: #527A58;
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.module-progress-info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.module-status {
+  font-weight: 600;
+  color: var(--forest);
+}
+
+/* Completed modules */
+
+.module-card.module-completed {
+  background-color: #EDF2E9;
+  border-color: #819C82;
+}
+
+.module-completed .module-number::after {
+  content: " ✓";
+  color: #527A58;
+}
+
+.module-completed .module-status {
+  color: #527A58;
+}
+
+/* =================================
+   Sidebar completion indicators
+   ================================= */
+
+.sidebar-completion-mark {
+  color: #527A58;
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.sidebar-lesson-completed {
+  color: #527A58;
+}
+
+/* =================================
+   Progress report download
+   ================================= */
+
+#export-progress {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px 20px;
+
+  background-color: transparent;
+  color: var(--white);
+
+  border: 1px solid var(--soft-sage);
+  border-radius: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease;
+}
+
+#export-progress:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* =================================
+   Educational lesson components
+   ================================= */
+
+/* Shared component properties */
+
+.lesson-tip,
+.practice-exercise,
+.common-mistake,
+.vocabulary-box,
+.expected-result,
+.optional-challenge {
+  padding: 20px 25px;
+  margin: 25px 0;
+  border-radius: 8px;
+  border-left: 5px solid;
+}
+
+/* Helpful tips */
+
+.lesson-tip {
+  background-color: #F0E5D2;
+  border-color: #B89A65;
+}
+
+/* Hands-on exercises */
+
+.practice-exercise {
+  background-color: #E3EAF0;
+  border-color: #7395AD;
+}
+
+/* Troubleshooting */
+
+.common-mistake {
+  background-color: #F3E3DE;
+  border-color: #B97D6B;
+}
+
+/* New vocabulary */
+
+.vocabulary-box {
+  background-color: #EDE7F2;
+  border-color: #9A85AF;
+}
+
+/* Expected results */
+
+.expected-result {
+  background-color: #E4ECE3;
+  border-color: #819C82;
+}
+
+/* Optional challenges */
+
+.optional-challenge {
+  background-color: #F5F0E5;
+  border-color: #B5A479;
+}
+
+/* Component headings */
+
+.lesson-tip h2,
+.practice-exercise h2,
+.common-mistake h2,
+.vocabulary-box h2,
+.expected-result h2,
+.optional-challenge h2 {
+  font-size: 1.3rem;
+  margin-top: 0;
+  border-bottom: none;
+}
+
+/* Keyboard shortcuts */
+
+kbd {
+  background-color: #FFFFFF;
+  color: #294B40;
+  border: 1px solid #BFC9BC;
+  border-bottom: 3px solid #BFC9BC;
+  border-radius: 5px;
+  padding: 3px 7px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+/* Lesson illustrations */
+
+.lesson-figure {
+  background-color: var(--white);
+  border: 1px solid var(--soft-sage);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px 0;
+}
+
+.lesson-figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.lesson-figure figcaption {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* =================================
+   End-of-module celebration
+   ================================= */
+
+.module-celebration {
+  background: linear-gradient(
+    135deg,
+    #E4ECE3,
+    var(--cream)
+  );
+
+  border: 2px solid var(--sage);
+  border-radius: 14px;
+  padding: 35px;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.module-celebration h2 {
+  color: var(--forest);
+  border-bottom: none;
+  margin-top: 0;
+}
+
+.module-celebration p:last-child {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.4rem;
+  color: var(--forest);
+}
+
+/* =================================
+   PowerShell practice terminal
+   ================================= */
+
+.terminal-simulator {
+  background-color: #202B25;
+  color: #E4ECE3;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 30px 0;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.9rem;
+}
+
+/* Terminal header */
+
+.terminal-header {
+  background-color: #35473C;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  font-weight: 600;
+}
+
+/* Simulated file system */
+
+.terminal-files {
+  padding: 15px 20px;
+  border-bottom: 1px solid #47675A;
+  font-size: 0.85rem;
+}
+
+.terminal-folder {
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.terminal-folder.current-folder {
+  background-color: #35473C;
+  color: #D8E8D2;
+  font-weight: 700;
+}
+
+/* Command history */
+
+.terminal-output {
+  height: 230px;
+  overflow-y: auto;
+  padding: 20px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.terminal-line {
+  margin-bottom: 8px;
+}
+
+.terminal-command {
+  color: #E8CB8E;
+}
+
+.terminal-error {
+  color: #F0BEA7;
+}
+
+.terminal-info {
+  color: #A9B5AC;
+}
+
+/* Command input */
+
+.terminal-form {
+  padding: 15px 20px;
+  margin: 0;
+}
+
+.terminal-prompt {
+  display: block;
+  color: #B6D5EE;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+  margin-bottom: 10px;
+}
+
+.terminal-input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.terminal-input {
+  flex: 1;
+  min-width: 0;
+  background-color: #162019;
+  color: #FFFFFF;
+  border: 1px solid #819C82;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: inherit;
+}
+
+.terminal-input:focus {
+  outline: 2px solid var(--sage);
+}
+
+/* Terminal buttons */
+
+.terminal-simulator button {
+  background-color: #35473C;
+  color: #E4ECE3;
+  border: 1px solid #819C82;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.terminal-simulator button:hover {
+  background-color: #47675A;
+}
+
+.terminal-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 20px 20px;
+}
+
+.terminal-shortcuts button {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 600px) {
+
+  .terminal-header {
+    flex-wrap: wrap;
+  }
+
+  .terminal-output {
+    height: 200px;
+  }
+
+}

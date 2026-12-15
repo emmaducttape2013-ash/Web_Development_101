@@ -1,0 +1,1271 @@
+[
+  {
+    "objectID": "playground.html",
+    "href": "playground.html",
+    "title": "Coding Playground",
+    "section": "",
+    "text": "Welcome to your coding playground!\nThis is a place to experiment with HTML and CSS. Feel free to change anything. You can always reset your code and start again.\n\n\n  \n    Try it yourself\n    \n      Reset code\n    \n  \n\n  \n\n    \n\n      HTML\n\n      &lt;h1&gt;Hello, world!&lt;/h1&gt;\n&lt;p&gt;This is my first website.&lt;/p&gt;\n\n      CSS\n\n      body {\n  background-color: #f7f4ec;\n  font-family: Georgia, serif;\n  padding: 20px;\n}\n\nh1 {\n  color: #294b40;\n}\n\n    \n\n    \n\n      Live preview"
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html",
+    "href": "lessons/module-00/lesson-01.html",
+    "title": "Welcome to the Course!",
+    "section": "",
+    "text": "Estimated time: 10–15 minutes | No coding required\nWelcome to Web Development 101!\nThis course is designed for anyone who wants to learn how to build websites, even if they have never written a single line of code.\nYou don’t need to be good at math, understand complicated computer terminology, or have any previous programming experience.\nAll you need is a computer, a little curiosity, and a willingness to try something new.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#what-youll-learn",
+    "href": "lessons/module-00/lesson-01.html#what-youll-learn",
+    "title": "Welcome to the Course!",
+    "section": "What you’ll learn",
+    "text": "What you’ll learn\nBy the end of this lesson, you will understand:\n\nHow this course is organized.\nWhat tools you will need.\nWhat you will learn throughout the course.\nHow to get help when you are stuck.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#how-this-course-works",
+    "href": "lessons/module-00/lesson-01.html#how-this-course-works",
+    "title": "Welcome to the Course!",
+    "section": "How this course works",
+    "text": "How this course works\nThis course is divided into nine modules, beginning with Module 00.\nEach module introduces a new set of skills and builds on what you learned in previous lessons.\nYou can work through the lessons at your own pace. There are no deadlines or grades.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#what-will-i-need",
+    "href": "lessons/module-00/lesson-01.html#what-will-i-need",
+    "title": "Welcome to the Course!",
+    "section": "What will I need?",
+    "text": "What will I need?\nFor now, all you need is:\n\nA Windows computer.\nAn internet connection.\nA web browser, such as Chrome or Microsoft Edge.\n\nWe will install any additional software together in later lessons.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#what-will-i-learn",
+    "href": "lessons/module-00/lesson-01.html#what-will-i-learn",
+    "title": "Welcome to the Course!",
+    "section": "What will I learn?",
+    "text": "What will I learn?\nThroughout this course, you will learn four main website development languages and formats.\n\n\n\nLanguage or format\nWhat it does\n\n\n\n\nHTML\nCreates the structure of a webpage.\n\n\nCSS\nControls how a webpage looks.\n\n\nMarkdown\nMakes writing formatted content easier.\n\n\nYAML\nHelps configure website settings.\n\n\n\nYou will also learn how to use Quarto to bring everything together into a complete website.\n\n\n\n\n\n\nTipRemember\n\n\n\nYou do not need to memorize everything!\nEven experienced website developers regularly look up code examples and refer to documentation.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#what-if-i-get-stuck",
+    "href": "lessons/module-00/lesson-01.html#what-if-i-get-stuck",
+    "title": "Welcome to the Course!",
+    "section": "What if I get stuck?",
+    "text": "What if I get stuck?\nGetting stuck is a normal part of learning.\nIf something does not work, try reading the instructions again and comparing your work to the examples.\nYou can also take a screenshot of the problem and send it to Emma.\nOn Windows, press Windows + Shift + S to open the screen capture tool.\n\n\n  \n    Knowledge Check\n  \n\n  \n\n    \n\n      \n        Do you need previous coding experience\n        to complete this course?\n      \n\n      \n        \n        Yes, I need to know how to code.\n      \n\n      \n        \n        No, I can start with no experience.\n      \n\n      \n        \n        I need to learn Python first.\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#lesson-summary",
+    "href": "lessons/module-00/lesson-01.html#lesson-summary",
+    "title": "Welcome to the Course!",
+    "section": "Lesson summary",
+    "text": "Lesson summary\n\nThis course is designed for absolute beginners.\nYou can work at your own pace.\nMaking mistakes is part of learning.\nYou do not need to memorize every piece of code.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-01.html#before-moving-on",
+    "href": "lessons/module-00/lesson-01.html#before-moving-on",
+    "title": "Welcome to the Course!",
+    "section": "Before moving on",
+    "text": "Before moving on\n\nI understand how the course is organized.\nI know what equipment I need.\nI know how to ask for help.\nI am ready to get started!\n\n\n\n  Ready to move on?\n\n  \n    Once you feel comfortable with everything\n    covered in this lesson, mark it as complete.\n  \n\n  \n    Mark lesson as complete",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.1 Welcome to the Course"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html",
+    "href": "lessons/module-00/lesson-03.html",
+    "title": "Installing Your Coding Tools",
+    "section": "",
+    "text": "Estimated time: 30–45 minutes | No previous coding experience required\nIn our previous lesson, we created an organized workspace for our coding projects.\nNow we are going to install the tools that will allow us to start building websites!\nAll of the tools we will use throughout this course are available for free. You do not need to purchase any software or sign up for a paid subscription.\nOnce the download is complete, open your Downloads folder in File Explorer.\nLook for the Visual Studio Code installer.\nDouble-click the installer to begin.\nAlthough we are installing Quarto today, we will not begin building Quarto websites immediately.\nFirst, we will learn the fundamentals of HTML and CSS so that we understand how websites work.\nThe terminal may look unfamiliar at first.\nYou do not need to memorize a large number of commands for this course.\nWe will introduce them slowly, explain what they do, and practice them together.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-youll-learn",
+    "href": "lessons/module-00/lesson-03.html#what-youll-learn",
+    "title": "Installing Your Coding Tools",
+    "section": "What you’ll learn",
+    "text": "What you’ll learn\nBy the end of this lesson, you will be able to:\n\nIdentify which version of Windows you are using.\nUnderstand what a code editor is.\nDownload and install Visual Studio Code.\nDownload and install Quarto.\nInstall the Quarto extension in Visual Studio Code.\nUnderstand what a terminal is.\nRun your first terminal command.\nVerify that Quarto has been installed successfully.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#checking-your-version-of-windows",
+    "href": "lessons/module-00/lesson-03.html#checking-your-version-of-windows",
+    "title": "Installing Your Coding Tools",
+    "section": "1. Checking your version of Windows",
+    "text": "1. Checking your version of Windows\nBefore installing our software, let’s find out which version of Windows your computer is running.\n\nPress the Windows key and the R key together.\nA small window called Run should appear.\nType the following:\nwinver\nPress Enter.\n\nA window should appear containing information about your version of Windows.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-you-should-see",
+    "href": "lessons/module-00/lesson-03.html#what-you-should-see",
+    "title": "Installing Your Coding Tools",
+    "section": "What you should see",
+    "text": "What you should see\nThe window should identify your operating system, such as Windows 10 or Windows 11.\nMake a note of which version you have.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#helpful-tip",
+    "href": "lessons/module-00/lesson-03.html#helpful-tip",
+    "title": "Installing Your Coding Tools",
+    "section": "Helpful tip",
+    "text": "Helpful tip\nIf you are unsure which installer to download, take a screenshot of your system information and ask Emma before continuing.\nAvoid sharing information such as your device ID or product ID.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-is-a-code-editor",
+    "href": "lessons/module-00/lesson-03.html#what-is-a-code-editor",
+    "title": "Installing Your Coding Tools",
+    "section": "2. What is a code editor?",
+    "text": "2. What is a code editor?\nYou may already be familiar with programs such as Microsoft Word.\nMicrosoft Word is a word processor. It is designed to help you create formatted documents containing text, photographs, tables, and other information.\nA code editor is a little different.\nA code editor allows us to write plain text files containing instructions that computers can understand.\nFor example, this is a small piece of HTML code:\n&lt;h1&gt;Welcome to my website!&lt;/h1&gt;\n&lt;p&gt;This is my first webpage.&lt;/p&gt;\nYou do not need to understand this code yet.\nWe will learn exactly what it means in a later lesson.\nA code editor provides helpful features such as:\n\nColoring different parts of your code.\nAutomatically indenting lines.\nSuggesting code as you type.\nHelping you identify mistakes.\nOrganizing your project files.\n\nThe code editor we will use is called Visual Studio Code.\nYou will often see it abbreviated as VS Code.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#new-vocabulary-code-editor",
+    "href": "lessons/module-00/lesson-03.html#new-vocabulary-code-editor",
+    "title": "Installing Your Coding Tools",
+    "section": "New vocabulary: Code editor",
+    "text": "New vocabulary: Code editor\nA code editor is a program designed to help you write, edit, and organize computer code.\nWe will use VS Code as our primary code editor throughout this course.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#downloading-visual-studio-code",
+    "href": "lessons/module-00/lesson-03.html#downloading-visual-studio-code",
+    "title": "Installing Your Coding Tools",
+    "section": "3. Downloading Visual Studio Code",
+    "text": "3. Downloading Visual Studio Code\nOpen your web browser and visit the official Visual Studio Code website:\nDownload Visual Studio Code\nLook for the Windows download options.\nFor most Windows computers, the appropriate option will be the x64 User Installer.\nIf your computer uses an ARM-based processor, choose the corresponding ARM64 installer.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#helpful-tip-1",
+    "href": "lessons/module-00/lesson-03.html#helpful-tip-1",
+    "title": "Installing Your Coding Tools",
+    "section": "Helpful tip",
+    "text": "Helpful tip\nAlways download software from its official website.\nAvoid advertisements or unfamiliar websites that offer alternative downloads.\nYou do not need to pay for Visual Studio Code.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#installing-visual-studio-code",
+    "href": "lessons/module-00/lesson-03.html#installing-visual-studio-code",
+    "title": "Installing Your Coding Tools",
+    "section": "4. Installing Visual Studio Code",
+    "text": "4. Installing Visual Studio Code\nThe installation process may look slightly different depending on your version of Windows and the installer.\nFollow the instructions displayed on your screen.\nYou may be asked to:\n\nAccept the license agreement.\nChoose an installation location.\nSelect additional installation options.\nConfirm that you want to install the software.\n\nFor the installation location, you can generally leave the default option unchanged.\n\nAdditional installation options\nIf the installer provides the following options, I recommend enabling them:\n\nCreate a desktop icon.\nAdd Open with Code to the Windows Explorer file context menu.\nAdd Open with Code to the Windows Explorer directory context menu.\nAdd to PATH.\n\nThese options will make VS Code easier to access throughout the course.\nYou do not need to understand what PATH means yet.\nWe will discuss it later in this lesson.\nClick Install and wait for the installation to finish.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#visual-studio-code-versus-visual-studio",
+    "href": "lessons/module-00/lesson-03.html#visual-studio-code-versus-visual-studio",
+    "title": "Installing Your Coding Tools",
+    "section": "Visual Studio Code versus Visual Studio",
+    "text": "Visual Studio Code versus Visual Studio\nMicrosoft offers two different programs with similar names:\n\nVisual Studio Code\nVisual Studio\n\nFor this course, we want Visual Studio Code.\nVisual Studio is a different program designed for other types of software development.\nYou do not need to install both.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#opening-visual-studio-code",
+    "href": "lessons/module-00/lesson-03.html#opening-visual-studio-code",
+    "title": "Installing Your Coding Tools",
+    "section": "5. Opening Visual Studio Code",
+    "text": "5. Opening Visual Studio Code\nOnce installation is complete, open VS Code.\nYou can do this by:\n\nClicking its desktop icon, if you created one.\nSearching for Visual Studio Code in the Start menu.\n\nThe first time you open VS Code, you may see a welcome screen containing tutorials, settings, and customization options.\nDo not worry about understanding everything yet.\nWe will explore the program together in our next lesson.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-you-should-see-1",
+    "href": "lessons/module-00/lesson-03.html#what-you-should-see-1",
+    "title": "Installing Your Coding Tools",
+    "section": "What you should see",
+    "text": "What you should see\nVisual Studio Code should open successfully.\nYou may see a welcome page and several icons along the left side of the window.\nYour colors may look different depending on the selected theme.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#optional-challenge-choose-a-color-theme",
+    "href": "lessons/module-00/lesson-03.html#optional-challenge-choose-a-color-theme",
+    "title": "Installing Your Coding Tools",
+    "section": "Optional challenge: Choose a color theme",
+    "text": "Optional challenge: Choose a color theme\nVS Code allows you to customize its appearance.\n\nOpen VS Code.\nPress Ctrl + Shift + P.\nType Color Theme.\nSelect Preferences: Color Theme.\nExplore the available themes.\n\nChoose whichever theme is most comfortable for your eyes.\nYou can change it again at any time.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-is-quarto",
+    "href": "lessons/module-00/lesson-03.html#what-is-quarto",
+    "title": "Installing Your Coding Tools",
+    "section": "6. What is Quarto?",
+    "text": "6. What is Quarto?\nQuarto is a tool that helps us turn source documents into finished websites, reports, presentations, and other types of documents.\nImagine that you are baking a cake.\nYour recipe contains the instructions.\nYour ingredients provide the materials.\nYour oven transforms those ingredients into the finished cake.\nQuarto works in a similar way.\nOur source files contain the instructions and materials for our website.\nQuarto processes those files and creates the finished webpages.\nThe process of transforming our source files into finished webpages is called rendering.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#new-vocabulary-rendering",
+    "href": "lessons/module-00/lesson-03.html#new-vocabulary-rendering",
+    "title": "Installing Your Coding Tools",
+    "section": "New vocabulary: Rendering",
+    "text": "New vocabulary: Rendering\nRendering is the process of transforming source files into a finished output.\nFor example, Quarto can render a source document into an HTML webpage.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#downloading-and-installing-quarto",
+    "href": "lessons/module-00/lesson-03.html#downloading-and-installing-quarto",
+    "title": "Installing Your Coding Tools",
+    "section": "7. Downloading and installing Quarto",
+    "text": "7. Downloading and installing Quarto\nVisit the official Quarto download page:\nDownload Quarto\nFind the download option for Windows that is appropriate for your computer.\nIf you are unsure which option to choose, ask Emma before continuing.\nOnce the download is complete:\n\nOpen your Downloads folder.\nLocate the Quarto installer.\nDouble-click the installer.\nFollow the installation instructions.\nWait for the installation to finish.\n\nYou can generally leave the default installation settings unchanged.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#helpful-tip-2",
+    "href": "lessons/module-00/lesson-03.html#helpful-tip-2",
+    "title": "Installing Your Coding Tools",
+    "section": "Helpful tip",
+    "text": "Helpful tip\nQuarto is different from VS Code.\nVS Code is where we write our code.\nQuarto is a tool that processes our source files and creates finished documents or websites.\nWe will use them together.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#installing-the-quarto-extension-in-vs-code",
+    "href": "lessons/module-00/lesson-03.html#installing-the-quarto-extension-in-vs-code",
+    "title": "Installing Your Coding Tools",
+    "section": "8. Installing the Quarto extension in VS Code",
+    "text": "8. Installing the Quarto extension in VS Code\nAn extension is an optional addition to a program that provides extra features.\nVS Code has many extensions available.\nWe are going to install the official Quarto extension to make working with Quarto easier.\n\nStep 1: Open Extensions\nOpen Visual Studio Code.\nLook at the vertical row of icons on the left side of the window.\nFind the Extensions icon, which resembles a group of small squares.\nYou can also open Extensions using this shortcut:\nCtrl + Shift + X\n\n\nStep 2: Search for Quarto\nIn the Extensions search box, type:\nQuarto\nLook for the official Quarto extension published by Quarto.\n\n\nStep 3: Install the extension\nClick the Install button.\nWait for the installation to finish.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-you-should-see-2",
+    "href": "lessons/module-00/lesson-03.html#what-you-should-see-2",
+    "title": "Installing Your Coding Tools",
+    "section": "What you should see",
+    "text": "What you should see\nThe Quarto extension should appear in your list of installed extensions.\nIts extension page should indicate that it is installed, typically by showing options such as Disable or Uninstall.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#the-quarto-extension-is-not-quarto-itself",
+    "href": "lessons/module-00/lesson-03.html#the-quarto-extension-is-not-quarto-itself",
+    "title": "Installing Your Coding Tools",
+    "section": "The Quarto extension is not Quarto itself",
+    "text": "The Quarto extension is not Quarto itself\nInstalling the Quarto extension in VS Code does not replace installing Quarto on your computer.\nWe need both:\n\nThe Quarto software installed on Windows.\nThe Quarto extension installed inside VS Code.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-is-a-terminal",
+    "href": "lessons/module-00/lesson-03.html#what-is-a-terminal",
+    "title": "Installing Your Coding Tools",
+    "section": "9. What is a terminal?",
+    "text": "9. What is a terminal?\nMost of the time, you interact with your computer by clicking buttons, opening folders, and selecting items from menus.\nThis is called a graphical user interface, or GUI.\nThere is another way to interact with your computer.\nInstead of clicking buttons, you can type instructions directly into a program called a terminal.\nFor example, we can type a command that asks Quarto to tell us which version is installed.\nThe terminal will display the result.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#new-vocabulary",
+    "href": "lessons/module-00/lesson-03.html#new-vocabulary",
+    "title": "Installing Your Coding Tools",
+    "section": "New vocabulary",
+    "text": "New vocabulary\nTerminal: A program that allows you to interact with your computer through typed commands.\nCommand: An instruction that you type for your computer to execute.\nShell: A program that interprets and runs the commands you type.\nPowerShell: A shell commonly used on Windows computers.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#opening-powershell",
+    "href": "lessons/module-00/lesson-03.html#opening-powershell",
+    "title": "Installing Your Coding Tools",
+    "section": "10. Opening PowerShell",
+    "text": "10. Opening PowerShell\nThere are two convenient ways to open PowerShell.\n\nOption 1: Open it from Windows\n\nClick the Start button.\nType PowerShell.\nOpen Windows PowerShell or PowerShell.\n\nYou do not need to run it as an administrator for the commands in this lesson.\n\n\nOption 2: Open it inside VS Code\nVS Code has its own built-in terminal.\n\nOpen VS Code.\nClick Terminal in the top menu.\nSelect New Terminal.\n\nA terminal panel should appear near the bottom of the VS Code window.\nOn Windows, this will often use PowerShell.\nIf a different shell opens, you can use the terminal’s dropdown menu to select PowerShell.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-you-should-see-3",
+    "href": "lessons/module-00/lesson-03.html#what-you-should-see-3",
+    "title": "Installing Your Coding Tools",
+    "section": "What you should see",
+    "text": "What you should see\nYour terminal may display something similar to:\nPS C:\\Users\\YourName&gt;\nThis is called a command prompt.\nYour computer is waiting for you to type an instruction.\nYour actual username and folder location will probably be different.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#you-do-not-need-to-type-the-prompt",
+    "href": "lessons/module-00/lesson-03.html#you-do-not-need-to-type-the-prompt",
+    "title": "Installing Your Coding Tools",
+    "section": "You do not need to type the prompt",
+    "text": "You do not need to type the prompt\nWhen you see an example such as:\nPS C:\\Users\\YourName&gt; quarto --version\nYou only need to type:\nquarto --version\nThe part before the command is displayed automatically by your terminal.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#running-your-first-command",
+    "href": "lessons/module-00/lesson-03.html#running-your-first-command",
+    "title": "Installing Your Coding Tools",
+    "section": "11. Running your first command",
+    "text": "11. Running your first command\nWe are going to verify that Quarto has been installed correctly.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#try-it-yourself",
+    "href": "lessons/module-00/lesson-03.html#try-it-yourself",
+    "title": "Installing Your Coding Tools",
+    "section": "Try it yourself",
+    "text": "Try it yourself\nOpen PowerShell.\nType the following command:\nquarto --version\nPress Enter.\nCongratulations! You have just run your first terminal command in this course.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-you-should-see-4",
+    "href": "lessons/module-00/lesson-03.html#what-you-should-see-4",
+    "title": "Installing Your Coding Tools",
+    "section": "What you should see",
+    "text": "What you should see\nIf Quarto is installed correctly, the terminal should display a version number.\nFor example:\n1.8.0\nYour version number may be different.\nThat is perfectly fine.\nThe important thing is that Quarto responds with a version number instead of an error.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#new-vocabulary-flag",
+    "href": "lessons/module-00/lesson-03.html#new-vocabulary-flag",
+    "title": "Installing Your Coding Tools",
+    "section": "New vocabulary: Flag",
+    "text": "New vocabulary: Flag\nA flag is an option that changes what a command does.\nIn our example, --version tells Quarto to display its version number.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#what-is-path",
+    "href": "lessons/module-00/lesson-03.html#what-is-path",
+    "title": "Installing Your Coding Tools",
+    "section": "12. What is PATH?",
+    "text": "12. What is PATH?\nEarlier in this lesson, we encountered an installation option called Add to PATH.\nPATH is a setting on your computer that contains a list of locations where Windows should look for programs.\nWhen you type:\nquarto --version\nWindows needs to find the Quarto program before it can run it.\nPATH helps Windows locate that program.\nThink of PATH as a list of places your computer knows to search.\nYou do not need to manually change your PATH settings for this lesson unless we discover an installation problem.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#troubleshooting",
+    "href": "lessons/module-00/lesson-03.html#troubleshooting",
+    "title": "Installing Your Coding Tools",
+    "section": "13. Troubleshooting",
+    "text": "13. Troubleshooting\n\nMy installer will not open.\nMake sure the download has finished.\nCheck that you downloaded the correct Windows installer for your computer.\nIf Windows displays an unfamiliar security warning, do not bypass it. Ask Emma for help.\n\n\nI cannot find Visual Studio Code.\nOpen the Start menu and search for:\nVisual Studio Code\nYou do not need a desktop icon to open the program.\n\n\nQuarto is not recognized.\nYou may see an error resembling:\nThe term 'quarto' is not recognized...\nThis usually means Windows cannot locate the Quarto program.\nTry the following:\n\nClose all open terminal windows.\nCompletely close Visual Studio Code.\nReopen Visual Studio Code or PowerShell.\nRun quarto --version again.\n\nIf the command still does not work, restart your computer and try again.\nIf you continue to receive an error, check that you installed Quarto itself, rather than only installing the VS Code extension.\nAsk Emma for help before changing any system settings.\n\n\nMy version number is different.\nThat is completely normal.\nSoftware is updated regularly.\nYour version number does not need to match the example exactly.\n\n\nI accidentally typed the wrong command.\nPress Backspace to correct your typing.\nIf you have already pressed Enter, you can simply type the correct command at the next prompt.\nMaking typing mistakes is a normal part of learning to code.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#optional-challenge-try-another-command",
+    "href": "lessons/module-00/lesson-03.html#optional-challenge-try-another-command",
+    "title": "Installing Your Coding Tools",
+    "section": "Optional challenge: Try another command",
+    "text": "Optional challenge: Try another command\nType the following into PowerShell:\nGet-Location\nPress Enter.\nThis command displays your current folder location.\nDoes the displayed path remind you of what we learned in our previous lesson?\nWe will explore folder navigation in the next lesson.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#knowledge-check",
+    "href": "lessons/module-00/lesson-03.html#knowledge-check",
+    "title": "Installing Your Coding Tools",
+    "section": "14. Knowledge check",
+    "text": "14. Knowledge check\nLet’s review what we learned today.\n\n\n  \n    Question 1\n  \n\n  \n\n    \n\n      \n        What is the main purpose of Visual Studio Code?\n      \n\n      \n        \n        Writing and editing code\n      \n\n      \n        \n        Viewing finished websites\n      \n\n      \n        \n        Managing Windows files and folders\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again\n    \n\n    \n\n  \n\n\n\n\n\n  \n    Question 2\n  \n\n  \n\n    \n\n      \n        What does rendering mean in Quarto?\n      \n\n      \n        \n        Installing a new program\n      \n\n      \n        \n        Transforming source files into finished output\n      \n\n      \n        \n        Changing the name of a file\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again\n    \n\n    \n\n  \n\n\n\n\n\n  \n    Question 3\n  \n\n  \n\n    \n\n      \n        Which command displays the installed version of Quarto?\n      \n\n      \n        \n        Get-Location\n      \n\n      \n        \n        quarto preview\n      \n\n      \n        \n        quarto --version\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#lesson-summary",
+    "href": "lessons/module-00/lesson-03.html#lesson-summary",
+    "title": "Installing Your Coding Tools",
+    "section": "Lesson summary",
+    "text": "Lesson summary\nToday you learned that:\n\nVS Code is a program used to write and edit code.\nQuarto transforms source files into finished output.\nExtensions provide additional features inside VS Code.\nA terminal allows us to communicate with our computer using typed commands.\nPowerShell interprets and runs our commands.\nFlags provide additional instructions to programs.\nPATH helps Windows locate installed programs.\n\nYou also installed your coding tools and ran your first terminal command!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-03.html#before-moving-on",
+    "href": "lessons/module-00/lesson-03.html#before-moving-on",
+    "title": "Installing Your Coding Tools",
+    "section": "Before moving on",
+    "text": "Before moving on\n\nI know which version of Windows I am using.\nI have installed Visual Studio Code.\nI can open Visual Studio Code.\nI have installed Quarto.\nI have installed the Quarto extension in VS Code.\nI can open PowerShell.\nI successfully ran quarto --version.\nI have completed the knowledge checks.\n\nIn our next lesson, we will explore Visual Studio Code, open our coding workspace, and create our very first practice file.\nYou now have the tools you need to start coding!\n\n\n  Ready to move on?\n\n  \n    Once your coding tools are installed and you\n    have successfully verified your Quarto installation,\n    mark this lesson as complete.\n  \n\n  \n    Mark lesson as complete",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.3 Installing Your Coding Tools"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Your first website starts with one line of code.",
+    "section": "",
+    "text": "LEARN AT YOUR OWN PACE\n\n\nYour first website starts with one line of code.\nLearn how to build beautiful websites using HTML, CSS, and Quarto — no previous coding experience required.\nWhether you’ve never written a line of code or simply want to learn something new, this course will guide you every step of the way.\nStart learning\n\n\n\n\n\n  \n    9\n    Modules\n  \n\n  \n    20\n    Lessons\n  \n\n  \n    100%\n    Self-paced\n  \n\n\n\n\n  \n    YOUR COURSE PROGRESS\n  \n\n  \n    Welcome to the course!\n  \n\n  \n    Your learning journey starts here.\n  \n\n  \n\n    0%\n\n    \n      0 lessons completed\n    \n\n  Download my progress report\n\n  \n\n  \n\n    \n\n  \n\n  \n\n    \n      UP NEXT\n    \n\n    \n      Before We Begin\n    \n\n    \n\n    \n      Start learning →\n    \n\n  \n\n\n\n\n\n  Your learning journey\n\n  \n    Start at the beginning and work through\n    each module at your own pace.\n  \n\n  \n\n \n\n  MODULE 00\n\n  Before We Begin\n\n  Get your Windows computer ready for coding.\n\n  4 lessons\n\n  Start learning →\n\n\n\n    \n      MODULE 01\n      Getting Started\n      Learn how websites work and write your first code.\n      2 lessons\n    \n\n    \n      MODULE 02\n      Learning HTML\n      Build webpages with text, images, and links.\n      2 lessons\n    \n\n    \n      MODULE 03\n      Learning CSS\n      Customize your website with colors and fonts.\n      2 lessons\n    \n\n    \n      MODULE 04\n      Website Layouts\n      Learn to arrange and organize your content.\n      2 lessons\n    \n\n    \n      MODULE 05\n      Meet Quarto\n      Create your first complete Quarto website.\n      2 lessons\n    \n\n    \n      MODULE 06\n      Customizing Quarto\n      Give your website its own unique personality.\n      2 lessons\n    \n\n    \n      MODULE 07\n      Your Own Website\n      Plan, design, and build an independent project.\n      2 lessons\n    \n\n    \n      MODULE 08\n      Going Live\n      Publish your website and share it with others.\n      2 lessons"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html",
+    "href": "lessons/module-00/lesson-02.html",
+    "title": "Getting Your Computer Ready",
+    "section": "",
+    "text": "Estimated time: 20–30 minutes | No coding required\nBefore we start building websites, we need to learn how to organize the files that will make up our website.\nYou may already be familiar with some of the concepts in this lesson. That’s wonderful! Consider this a refresher before we move on to coding.\nHere is what each folder will be used for:",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#what-youll-learn",
+    "href": "lessons/module-00/lesson-02.html#what-youll-learn",
+    "title": "Getting Your Computer Ready",
+    "section": "What you’ll learn",
+    "text": "What you’ll learn\nBy the end of this lesson, you will be able to:\n\nOpen and navigate Windows File Explorer.\nUnderstand the difference between files and folders.\nRecognize common file extensions.\nUnderstand what a file path is.\nCreate an organized workspace for your coding projects.\nUse a few helpful Windows keyboard shortcuts.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#what-is-a-file",
+    "href": "lessons/module-00/lesson-02.html#what-is-a-file",
+    "title": "Getting Your Computer Ready",
+    "section": "1. What is a file?",
+    "text": "1. What is a file?\nA file is a collection of information stored on your computer.\nYou probably already use many different types of files every day without thinking about them.\nFor example:\n\nA photograph from your phone.\nA Microsoft Word document.\nA PDF containing a recipe.\nA song saved on your computer.\n\nWebsites are also made up of files!\nInstead of containing only photographs or documents, website files can contain instructions that tell a web browser what to display and how to display it.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#what-is-a-folder",
+    "href": "lessons/module-00/lesson-02.html#what-is-a-folder",
+    "title": "Getting Your Computer Ready",
+    "section": "2. What is a folder?",
+    "text": "2. What is a folder?\nA folder is a container that helps you organize files.\nImagine a filing cabinet in your home. Inside the cabinet are folders containing different documents.\nYour computer works in a similar way.\nA folder can contain files, other folders, or both.\nFor example:\nDocuments/\n├── Recipes/\n│   ├── Bread.docx\n│   └── Cookies.pdf\n├── Family_Photos/\n│   └── Vacation.jpg\n└── Shopping_List.txt\nThe Documents folder contains two smaller folders and one text file.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#new-vocabulary",
+    "href": "lessons/module-00/lesson-02.html#new-vocabulary",
+    "title": "Getting Your Computer Ready",
+    "section": "New vocabulary",
+    "text": "New vocabulary\nDirectory: Another word for a folder.\nProgrammers often use the word directory instead of folder. Both words refer to the same basic concept.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#opening-file-explorer",
+    "href": "lessons/module-00/lesson-02.html#opening-file-explorer",
+    "title": "Getting Your Computer Ready",
+    "section": "3. Opening File Explorer",
+    "text": "3. Opening File Explorer\nFile Explorer is a program built into Windows that allows you to view, organize, and manage your files.\nThere are several ways to open it.\n\nOption 1: Use the taskbar\nLook for a yellow folder icon near the bottom of your screen. Click it to open File Explorer.\n\n\nOption 2: Use a keyboard shortcut\nPress the Windows key and the E key at the same time.\nWindows + E\n\n\nOption 3: Use the Start menu\n\nClick the Start button.\nType File Explorer.\nClick the File Explorer application.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#helpful-tip",
+    "href": "lessons/module-00/lesson-02.html#helpful-tip",
+    "title": "Getting Your Computer Ready",
+    "section": "Helpful tip",
+    "text": "Helpful tip\nWhen instructions tell you to press two keys together, hold down the first key while pressing the second.\nFor example, hold down the Windows key, press E, and then release both keys.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#exploring-file-explorer",
+    "href": "lessons/module-00/lesson-02.html#exploring-file-explorer",
+    "title": "Getting Your Computer Ready",
+    "section": "4. Exploring File Explorer",
+    "text": "4. Exploring File Explorer\nWhen File Explorer opens, you will usually see a navigation panel on the left and a larger area displaying files and folders on the right.\nSome common locations include:\n\n\n\nLocation\nWhat it contains\n\n\n\n\nDesktop\nFiles and folders on your desktop\n\n\nDocuments\nDocuments and other personal files\n\n\nDownloads\nFiles downloaded from the internet\n\n\nPictures\nPhotographs and other images\n\n\nThis PC\nDrives and storage on your computer\n\n\n\nClicking a folder opens it and displays its contents.\nYou can use the back arrow near the top of File Explorer to return to the previous location.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#try-it-yourself",
+    "href": "lessons/module-00/lesson-02.html#try-it-yourself",
+    "title": "Getting Your Computer Ready",
+    "section": "Try it yourself",
+    "text": "Try it yourself\n\nOpen File Explorer.\nFind your Documents folder.\nClick it to view its contents.\nOpen your Downloads folder.\nUse the back arrow to return to Documents.\n\nTake a moment to explore. Simply opening folders will not delete or change your files.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#understanding-file-extensions",
+    "href": "lessons/module-00/lesson-02.html#understanding-file-extensions",
+    "title": "Getting Your Computer Ready",
+    "section": "5. Understanding file extensions",
+    "text": "5. Understanding file extensions\nLook at the following filenames:\nrecipe.docx\nvacation.jpg\ninstructions.pdf\nnotes.txt\nNotice the letters after the final period.\nThese are called file extensions.\nA file extension helps your computer identify what kind of file it is.\nThroughout this course, we will encounter several new file extensions.\n\n\n\nExtension\nType of file\n\n\n\n\n.txt\nPlain text file\n\n\n.html\nWebpage\n\n\n.css\nWebsite styling instructions\n\n\n.qmd\nQuarto document\n\n\n.yml\nConfiguration file\n\n\n.jpg\nImage\n\n\n.png\nImage\n\n\n\nYou do not need to memorize these yet.\nWe will introduce each one when we begin using it.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#new-vocabulary-file-extension",
+    "href": "lessons/module-00/lesson-02.html#new-vocabulary-file-extension",
+    "title": "Getting Your Computer Ready",
+    "section": "New vocabulary: File extension",
+    "text": "New vocabulary: File extension\nA file extension is the part of a filename that appears after its final period.\nIn the filename index.html, the extension is .html.\nThe filename and extension are both important when creating websites.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#showing-file-extensions-in-windows",
+    "href": "lessons/module-00/lesson-02.html#showing-file-extensions-in-windows",
+    "title": "Getting Your Computer Ready",
+    "section": "6. Showing file extensions in Windows",
+    "text": "6. Showing file extensions in Windows\nWindows sometimes hides familiar file extensions.\nFor everyday computer use, this may not be a problem. However, when coding, we need to see the complete filename.\n\nIf you have Windows 11\n\nOpen File Explorer.\nClick View in the toolbar.\nMove your mouse over Show.\nSelect File name extensions.\n\n\n\nIf you have Windows 10\n\nOpen File Explorer.\nClick the View tab near the top.\nFind the checkbox labeled File name extensions.\nMake sure it is checked.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#what-you-should-see",
+    "href": "lessons/module-00/lesson-02.html#what-you-should-see",
+    "title": "Getting Your Computer Ready",
+    "section": "What you should see",
+    "text": "What you should see\nFiles should now display their full names, including extensions such as .docx, .jpg, or .txt.\nIf extensions were already visible, you may not notice any changes.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#why-is-this-important",
+    "href": "lessons/module-00/lesson-02.html#why-is-this-important",
+    "title": "Getting Your Computer Ready",
+    "section": "Why is this important?",
+    "text": "Why is this important?\nImagine that you create a text file and name it index.html.\nIf Windows is hiding file extensions, the actual filename might be:\nindex.html.txt\nThis is still a text file, not an HTML file.\nBy showing file extensions, we can easily identify and prevent this mistake.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#understanding-file-paths",
+    "href": "lessons/module-00/lesson-02.html#understanding-file-paths",
+    "title": "Getting Your Computer Ready",
+    "section": "7. Understanding file paths",
+    "text": "7. Understanding file paths\nEvery file on your computer has a location.\nA file path describes that location.\nThink of a file path like a mailing address.\nA mailing address tells you how to find a particular house. A file path tells your computer how to find a particular file.\nHere is an example of a Windows file path:\nC:\\Users\\YourName\\Documents\\Website_Course\nLet’s break this down.\n\n\n\nPart\nMeaning\n\n\n\n\nC:\\\nThe main storage drive in this example\n\n\nUsers\nA folder containing user profiles\n\n\nYourName\nYour personal user folder\n\n\nDocuments\nYour Documents folder\n\n\nWebsite_Course\nOur new coding workspace\n\n\n\nYour actual file path may look different.\nFor example, if your Documents folder is connected to OneDrive, your path may contain the word OneDrive.\nThat is perfectly fine.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#finding-your-current-file-path",
+    "href": "lessons/module-00/lesson-02.html#finding-your-current-file-path",
+    "title": "Getting Your Computer Ready",
+    "section": "Finding your current file path",
+    "text": "Finding your current file path\nWhen you are inside a folder in File Explorer, click the address bar near the top of the window.\nWindows will usually display the full path to your current location.\nYou do not need to memorize the path. You just need to understand what it represents.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#creating-your-coding-workspace",
+    "href": "lessons/module-00/lesson-02.html#creating-your-coding-workspace",
+    "title": "Getting Your Computer Ready",
+    "section": "8. Creating your coding workspace",
+    "text": "8. Creating your coding workspace\nNow we are going to create a special folder for everything you make throughout this course.\nKeeping your projects together will make them much easier to find later.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#try-it-yourself-create-your-course-folder",
+    "href": "lessons/module-00/lesson-02.html#try-it-yourself-create-your-course-folder",
+    "title": "Getting Your Computer Ready",
+    "section": "Try it yourself: Create your course folder",
+    "text": "Try it yourself: Create your course folder\n\nOpen File Explorer.\nNavigate to your Documents folder.\nRight-click an empty area.\nSelect New, then Folder.\nType the following name:\nWebsite_Course\nPress Enter.\nDouble-click your new folder to open it.\n\nCongratulations! You have created your coding workspace.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#what-you-should-see-1",
+    "href": "lessons/module-00/lesson-02.html#what-you-should-see-1",
+    "title": "Getting Your Computer Ready",
+    "section": "What you should see",
+    "text": "What you should see\nYour folder structure should look like this:\nDocuments/\n└── Website_Course/\n    ├── practice/\n    ├── projects/\n    └── resources/\nWe will use these folders throughout the course.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#naming-files-and-folders",
+    "href": "lessons/module-00/lesson-02.html#naming-files-and-folders",
+    "title": "Getting Your Computer Ready",
+    "section": "9. Naming files and folders",
+    "text": "9. Naming files and folders\nWhen building websites, it is helpful to follow consistent naming habits.\nAlthough Windows allows spaces in filenames, spaces can make website file paths more complicated.\nCompare these examples:\n\n\n\nLess convenient\nEasier to work with\n\n\n\n\nMy First Website\nmy-first-website\n\n\nFamily Photo 1.jpg\nfamily-photo-1.jpg\n\n\nMy Styles.css\nmy-styles.css\n\n\nAbout Me.html\nabout-me.html\n\n\n\nFor website files, we will generally use lowercase letters and hyphens or underscores instead of spaces.\nThis is a helpful convention, not a requirement for every file on your computer.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#why-lowercase-letters",
+    "href": "lessons/module-00/lesson-02.html#why-lowercase-letters",
+    "title": "Getting Your Computer Ready",
+    "section": "Why lowercase letters?",
+    "text": "Why lowercase letters?\nWindows often treats uppercase and lowercase filenames as equivalent.\nHowever, some computers that host websites treat them as different filenames.\nUsing consistent lowercase names helps prevent problems when we eventually publish our websites.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#helpful-keyboard-shortcuts",
+    "href": "lessons/module-00/lesson-02.html#helpful-keyboard-shortcuts",
+    "title": "Getting Your Computer Ready",
+    "section": "10. Helpful keyboard shortcuts",
+    "text": "10. Helpful keyboard shortcuts\nKeyboard shortcuts allow you to perform common actions without navigating through menus.\nHere are a few that will be useful throughout this course.\n\n\n\nShortcut\nWhat it does\n\n\n\n\nWindows + E\nOpen File Explorer\n\n\nCtrl + C\nCopy\n\n\nCtrl + V\nPaste\n\n\nCtrl + Z\nUndo\n\n\nCtrl + S\nSave a document in an editor\n\n\nF2\nRename a selected file or folder\n\n\nCtrl + Shift + N\nCreate a new folder in File Explorer\n\n\nWindows + Shift + S\nCapture part of your screen\n\n\n\nYou do not need to memorize all of these.\nYou can always return to this lesson if you forget a shortcut.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#optional-challenge",
+    "href": "lessons/module-00/lesson-02.html#optional-challenge",
+    "title": "Getting Your Computer Ready",
+    "section": "Optional challenge",
+    "text": "Optional challenge\nTry creating a new folder inside your practice folder using only the keyboard shortcut:\nCtrl + Shift + N\nName it lesson-00-02.\nIf you can do this, you have already learned a useful shortcut that many programmers use regularly!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#troubleshooting",
+    "href": "lessons/module-00/lesson-02.html#troubleshooting",
+    "title": "Getting Your Computer Ready",
+    "section": "11. Troubleshooting",
+    "text": "11. Troubleshooting\n\nI cannot find my Documents folder.\nTry clicking the address bar in File Explorer and typing:\nshell:Personal\nPress Enter. This should open your personal Documents folder.\n\n\nI cannot see file extensions.\nReturn to Section 6 and check that File name extensions is enabled.\n\n\nI accidentally gave a folder the wrong name.\nSelect the folder and press F2.\nType the correct name and press Enter.\n\n\nMy computer looks different from the instructions.\nWindows 10 and Windows 11 have slightly different menus and appearances.\nIf you are unsure which version you have, press Windows + R, type winver, and press Enter.\nYou can also send Emma a screenshot if you need help.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#knowledge-check",
+    "href": "lessons/module-00/lesson-02.html#knowledge-check",
+    "title": "Getting Your Computer Ready",
+    "section": "12. Knowledge check",
+    "text": "12. Knowledge check\nLet’s review what you have learned!\n\n\n  \n    Question 1\n  \n\n  \n\n    \n\n      What is a directory?\n\n      \n        \n        A web browser\n      \n\n      \n        \n        Another name for a folder\n      \n\n      \n        \n        A file extension\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again\n    \n\n    \n\n  \n\n\n\n\n\n  \n    Question 2\n  \n\n  \n\n    \n\n      \n        What is the file extension in index.html?\n      \n\n      \n        \n        index\n      \n\n      \n        \n        .html\n      \n\n      \n        \n        .txt\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again\n    \n\n    \n\n  \n\n\n\n\n\n  \n    Question 3\n  \n\n  \n\n    \n\n      \n        What does a file path tell us?\n      \n\n      \n        \n        How large a file is\n      \n\n      \n        \n        What is written inside a file\n      \n\n      \n        \n        Where a file or folder is located\n      \n\n    \n\n    \n      Check answer\n    \n\n    \n      Try again",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#lesson-summary",
+    "href": "lessons/module-00/lesson-02.html#lesson-summary",
+    "title": "Getting Your Computer Ready",
+    "section": "Lesson summary",
+    "text": "Lesson summary\nToday you learned that:\n\nFiles store information on your computer.\nFolders help organize files.\nA directory is another name for a folder.\nFile extensions identify different types of files.\nFile paths describe where files are located.\nOrganizing your coding projects makes them easier to manage.\n\nYou also created your very own coding workspace!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-02.html#before-moving-on",
+    "href": "lessons/module-00/lesson-02.html#before-moving-on",
+    "title": "Getting Your Computer Ready",
+    "section": "Before moving on",
+    "text": "Before moving on\n\nI can open File Explorer.\nI understand the difference between files and folders.\nI have enabled file name extensions.\nI understand what a file path represents.\nI have created my Website_Course folder.\nI have created my three practice folders.\nI have completed the knowledge checks.\n\nIn the next lesson, we will install the tools needed to start writing code.\nYou are one step closer to creating your first website!\n\n\n  Ready to move on?\n\n  \n    Once you feel comfortable with everything\n    covered in this lesson, mark it as complete.\n  \n\n  \n    Mark lesson as complete",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.2 Getting Your Computer Ready"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html",
+    "href": "lessons/module-00/lesson-04.html",
+    "title": "Your Coding Workspace",
+    "section": "",
+    "text": "Estimated time: 30–45 minutes | Hands-on practice\nWelcome to the final lesson of our introductory module!\nSo far, you have learned how to organize your files, created a coding workspace, installed your coding tools, and successfully run your first terminal command.\nToday, we are going to bring all of those skills together.\nBy the end of this lesson, you will have created your very first file using Visual Studio Code!\nCongratulations! You have created your first practice file.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#what-youll-learn",
+    "href": "lessons/module-00/lesson-04.html#what-youll-learn",
+    "title": "Your Coding Workspace",
+    "section": "What you’ll learn",
+    "text": "What you’ll learn\nBy the end of this lesson, you will be able to:\n\nOpen a project folder in Visual Studio Code.\nIdentify the main areas of the VS Code interface.\nCreate, edit, save, and rename files.\nUnderstand the difference between absolute and relative file paths.\nNavigate folders using PowerShell.\nUnderstand the concept of a working directory.\nCreate your first practice document.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#opening-your-coding-workspace",
+    "href": "lessons/module-00/lesson-04.html#opening-your-coding-workspace",
+    "title": "Your Coding Workspace",
+    "section": "1. Opening your coding workspace",
+    "text": "1. Opening your coding workspace\nIn Lesson 0.2, we created a folder called Website_Course inside your Documents folder.\nToday, we are going to open that folder in VS Code.\n\nOpen Visual Studio Code.\nClick File in the top menu.\nSelect Open Folder.\nNavigate to your Documents folder.\nSelect the Website_Course folder.\nClick Select Folder.\n\nVS Code may ask whether you trust the authors of the files in this folder.\nBecause this is your own folder that you created, you can choose to trust it.\nOnly trust folders when you know where their contents came from.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#what-you-should-see",
+    "href": "lessons/module-00/lesson-04.html#what-you-should-see",
+    "title": "Your Coding Workspace",
+    "section": "What you should see",
+    "text": "What you should see\nThe left side of VS Code should display your Website_Course folder and its contents:\nWebsite_Course/\n├── practice/\n├── projects/\n└── resources/\nIf you can see these three folders, you have successfully opened your coding workspace!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#new-vocabulary-workspace",
+    "href": "lessons/module-00/lesson-04.html#new-vocabulary-workspace",
+    "title": "Your Coding Workspace",
+    "section": "New vocabulary: Workspace",
+    "text": "New vocabulary: Workspace\nA workspace is the collection of files and folders that you are currently working with in your editor.\nOpening a folder in VS Code allows you to access all of its contents without opening each file individually.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#exploring-visual-studio-code",
+    "href": "lessons/module-00/lesson-04.html#exploring-visual-studio-code",
+    "title": "Your Coding Workspace",
+    "section": "2. Exploring Visual Studio Code",
+    "text": "2. Exploring Visual Studio Code\nVS Code may look a little overwhelming at first.\nThere are many buttons, menus, and panels, but we only need to understand a few of them to get started.\n\nThe activity bar\nThe activity bar is the vertical row of icons, usually located on the far left side of VS Code.\nThese icons allow you to switch between different tools.\nSome common tools include:\n\n\n\nTool\nPurpose\n\n\n\n\nExplorer\nView and organize your files\n\n\nSearch\nFind text within your files\n\n\nSource Control\nTrack changes to your code\n\n\nRun and Debug\nRun and troubleshoot programs\n\n\nExtensions\nInstall additional editor features\n\n\n\nFor now, we will primarily use Explorer and Extensions.\n\n\nThe Explorer panel\nThe Explorer panel displays the files and folders inside your workspace.\nClick the arrow beside a folder to expand it.\nClick the arrow again to collapse it.\nClicking a file opens it in the editor.\n\n\nThe editor area\nThe editor is the large central area where you write and edit your files.\nYou can have multiple files open at the same time.\nEach open file has its own tab near the top of the editor.\nThis is similar to having multiple tabs open in your web browser.\n\n\nThe terminal\nThe terminal allows you to type commands without leaving VS Code.\nTo open it:\n\nClick Terminal in the top menu.\nSelect New Terminal.\n\nThe terminal usually appears near the bottom of the window.\n\n\nThe status bar\nThe status bar is located along the bottom of the VS Code window.\nIt displays information about your current file and editor settings.\nWe will learn more about this as we begin coding.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#helpful-tip",
+    "href": "lessons/module-00/lesson-04.html#helpful-tip",
+    "title": "Your Coding Workspace",
+    "section": "Helpful tip",
+    "text": "Helpful tip\nIf you accidentally close a panel, don’t worry!\nYou can usually reopen it using the View menu at the top of VS Code.\nExploring the interface is a normal part of learning a new program.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#creating-your-first-practice-file",
+    "href": "lessons/module-00/lesson-04.html#creating-your-first-practice-file",
+    "title": "Your Coding Workspace",
+    "section": "3. Creating your first practice file",
+    "text": "3. Creating your first practice file\nLet’s create a plain text file.\nWe are not writing website code quite yet. Instead, we are practicing the process of creating and saving a file.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#try-it-yourself",
+    "href": "lessons/module-00/lesson-04.html#try-it-yourself",
+    "title": "Your Coding Workspace",
+    "section": "Try it yourself",
+    "text": "Try it yourself\n\nFind the practice folder in the Explorer panel.\nRight-click the practice folder.\nSelect New Folder.\nName the folder lesson-00-04.\nRight-click your new folder.\nSelect New File.\nName the file hello.txt.\nPress Enter.\n\nYour new file should open in the editor.\nType the following text:\nHello, world!\n\nThis is my first file in Visual Studio Code.\n\nI am learning how to build websites!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#saving-your-work",
+    "href": "lessons/module-00/lesson-04.html#saving-your-work",
+    "title": "Your Coding Workspace",
+    "section": "4. Saving your work",
+    "text": "4. Saving your work\nCreating a file and saving its contents are two different things.\nWhen you make changes to a file, VS Code may display a small circle on the file’s tab.\nThis usually means that your changes have not been saved yet.\nTo save your file, press:\nCtrl + S\nYou can also click File, then Save.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#what-you-should-see-1",
+    "href": "lessons/module-00/lesson-04.html#what-you-should-see-1",
+    "title": "Your Coding Workspace",
+    "section": "What you should see",
+    "text": "What you should see\nAfter saving your file, the unsaved changes indicator should disappear.\nYour text is now stored in the file on your computer.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#try-it-yourself-test-your-saved-file",
+    "href": "lessons/module-00/lesson-04.html#try-it-yourself-test-your-saved-file",
+    "title": "Your Coding Workspace",
+    "section": "Try it yourself: Test your saved file",
+    "text": "Try it yourself: Test your saved file\n\nSave your hello.txt file.\nClose its editor tab.\nFind hello.txt in the Explorer panel.\nClick the file to open it again.\n\nIs your text still there?\nIf it is, you successfully saved your work!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#auto-save",
+    "href": "lessons/module-00/lesson-04.html#auto-save",
+    "title": "Your Coding Workspace",
+    "section": "Auto Save",
+    "text": "Auto Save\nVS Code has an optional feature called Auto Save.\nWhen enabled, VS Code can automatically save changes to your files.\nYou can find this option under the File menu.\nFor now, I recommend practicing Ctrl + S so that saving your work becomes a familiar habit.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#editing-and-renaming-files",
+    "href": "lessons/module-00/lesson-04.html#editing-and-renaming-files",
+    "title": "Your Coding Workspace",
+    "section": "5. Editing and renaming files",
+    "text": "5. Editing and renaming files\nYou can change the contents of a file at any time.\nTry adding the following sentence to hello.txt:\nI successfully created and saved my first file!\nRemember to save your changes.\n\nRenaming a file\nYou can also change the name of a file without changing its contents.\n\nRight-click hello.txt in the Explorer panel.\nSelect Rename.\nChange the name to my-first-file.txt.\nPress Enter.\n\nYour text should remain exactly the same.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#be-careful-when-changing-file-extensions",
+    "href": "lessons/module-00/lesson-04.html#be-careful-when-changing-file-extensions",
+    "title": "Your Coding Workspace",
+    "section": "Be careful when changing file extensions",
+    "text": "Be careful when changing file extensions\nChanging a filename from hello.txt to notes.txt does not change the type of file.\nHowever, changing hello.txt to hello.jpg does not magically turn your text into a photograph.\nA file’s extension should match the kind of information it contains.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#your-current-folder-location",
+    "href": "lessons/module-00/lesson-04.html#your-current-folder-location",
+    "title": "Your Coding Workspace",
+    "section": "6. Your current folder location",
+    "text": "6. Your current folder location\nIn our previous lesson, we learned that PowerShell allows us to communicate with our computer using typed commands.\nWhenever we use a terminal, we are working from a particular folder.\nThis folder is called our current working directory.\nOpen a new terminal inside VS Code.\nType the following command and press Enter:\nGet-Location",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#what-you-should-see-2",
+    "href": "lessons/module-00/lesson-04.html#what-you-should-see-2",
+    "title": "Your Coding Workspace",
+    "section": "What you should see",
+    "text": "What you should see\nYour terminal may display something similar to:\nPath\n----\nC:\\Users\\YourName\\Documents\\Website_Course\nYour actual path may be different.\nIf you opened the Website_Course folder in VS Code, a new terminal will normally start in that folder.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#new-vocabulary-working-directory",
+    "href": "lessons/module-00/lesson-04.html#new-vocabulary-working-directory",
+    "title": "Your Coding Workspace",
+    "section": "New vocabulary: Working directory",
+    "text": "New vocabulary: Working directory\nThe working directory is the folder that your terminal is currently working from.\nMany commands operate on files and folders relative to this location.\nKnowing your working directory helps you understand where your commands will operate.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#listing-files-and-folders",
+    "href": "lessons/module-00/lesson-04.html#listing-files-and-folders",
+    "title": "Your Coding Workspace",
+    "section": "7. Listing files and folders",
+    "text": "7. Listing files and folders\nWe can use PowerShell to see what is inside our current folder.\nType:\nGet-ChildItem\nPress Enter.\nPowerShell should display a list of the files and folders in your current location.\nYou may see additional information, such as file sizes and modification dates.\nFor now, focus on the names.\nYou can also use the shorter command:\nls\nIn PowerShell, ls is an alternative name for Get-ChildItem.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#new-vocabulary-alias",
+    "href": "lessons/module-00/lesson-04.html#new-vocabulary-alias",
+    "title": "Your Coding Workspace",
+    "section": "New vocabulary: Alias",
+    "text": "New vocabulary: Alias\nAn alias is an alternative name for a command.\nFor example, ls is an alias for Get-ChildItem in PowerShell.\nAliases allow us to type commonly used commands more quickly.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#moving-between-folders",
+    "href": "lessons/module-00/lesson-04.html#moving-between-folders",
+    "title": "Your Coding Workspace",
+    "section": "8. Moving between folders",
+    "text": "8. Moving between folders\nWe can change our working directory using the Set-Location command.\nIts commonly used alias is cd.\nThe letters cd stand for change directory.\nIf you are currently inside Website_Course, type:\ncd practice\nPress Enter.\nYou have now moved into the practice folder.\nTo confirm your location, type:\nGet-Location\nYour path should now end with:\nWebsite_Course\\practice\n\nMoving into another folder\nEarlier, we created a folder called lesson-00-04 inside the practice folder.\nType:\ncd lesson-00-04\nNow list the contents of this folder:\nls\nYou should see my-first-file.txt.\n\n\nMoving back to the parent folder\nTo move up one folder, type:\ncd ..\nThe two periods represent the parent directory, which is the folder containing your current folder.\nRun the command again to return to Website_Course.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#try-it-yourself-1",
+    "href": "lessons/module-00/lesson-04.html#try-it-yourself-1",
+    "title": "Your Coding Workspace",
+    "section": "Try it yourself",
+    "text": "Try it yourself\nStarting inside Website_Course, use the terminal to:\n\nMove into the practice folder.\nMove into the lesson-00-04 folder.\nList the files in that folder.\nReturn to the practice folder.\nReturn to Website_Course.\nConfirm your final location using Get-Location.\n\nYou can repeat this exercise as many times as you like.\nThese commands only navigate and display information. They do not delete or modify your files.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#absolute-and-relative-paths",
+    "href": "lessons/module-00/lesson-04.html#absolute-and-relative-paths",
+    "title": "Your Coding Workspace",
+    "section": "9. Absolute and relative paths",
+    "text": "9. Absolute and relative paths\nThere are two common ways to describe the location of a file or folder.\n\nAbsolute paths\nAn absolute path describes the complete location of a file or folder.\nFor example:\nC:\\Users\\YourName\\Documents\\Website_Course\\practice\nThis path identifies the folder starting from the storage drive.\nIt does not depend on your current location.\n\n\nRelative paths\nA relative path describes a location starting from your current folder.\nIf you are already inside Website_Course, you can refer to the practice folder simply as:\npractice\nBoth examples can refer to the same folder.\nThe difference is where the instructions begin.\nThink of it like giving someone directions.\nAn absolute path is like providing a complete street address.\nA relative path is like saying, “Go into the next room.”\nThe second instruction only makes sense if you know where you are starting.\n\n\nSpecial path symbols\n\n\n\nSymbol\nMeaning\n\n\n\n\n.\nThe current folder\n\n\n..\nThe parent folder\n\n\n\\\nWindows path separator\n\n\n/\nCommon path separator in website URLs\n\n\n\nUnderstanding relative paths will be especially important when we begin connecting HTML files, CSS files, and images.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#paths-containing-spaces",
+    "href": "lessons/module-00/lesson-04.html#paths-containing-spaces",
+    "title": "Your Coding Workspace",
+    "section": "Paths containing spaces",
+    "text": "Paths containing spaces\nIf a folder name contains spaces, you can surround its path with quotation marks.\nFor example:\ncd \"My First Website\"\nThe quotation marks tell PowerShell to treat the entire folder name as one item.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#practice-terminal",
+    "href": "lessons/module-00/lesson-04.html#practice-terminal",
+    "title": "Your Coding Workspace",
+    "section": "10. Practice terminal",
+    "text": "10. Practice terminal\nBefore continuing, try practicing your new commands using the simulated terminal below.\nThis terminal is not connected to your actual computer. It contains a small imaginary folder structure that you can safely explore.\nTry using:\n\nGet-Location\nls\ncd practice\ncd lesson-00-04\ncd ..\nclear\n\nYou can reset the simulator whenever you want to start over.\n\n\n  \n\n    PowerShell Practice Terminal\n\n    \n      Reset\n    \n\n  \n\n  \n\n  \n\n  \n\n    \n\n    \n\n      \n\n      \n        Run\n      \n\n    \n\n  \n\n  \n\n    \n      help\n    \n\n    \n      Get-Location\n    \n\n    \n      ls\n    \n\n    \n      cd practice\n    \n\n    \n      cd lesson-00-04\n    \n\n    \n      cd ..\n    \n\n    \n      clear",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#troubleshooting",
+    "href": "lessons/module-00/lesson-04.html#troubleshooting",
+    "title": "Your Coding Workspace",
+    "section": "11. Troubleshooting",
+    "text": "11. Troubleshooting\n\nI cannot see my files in VS Code.\nMake sure you have opened the Website_Course folder rather than an individual file.\nUse File, then Open Folder, to reopen your workspace if necessary.\n\n\nMy terminal is in the wrong folder.\nRun Get-Location to determine your current location.\nUse cd to navigate to the correct folder, or open a new terminal after opening the correct workspace in VS Code.\n\n\nPowerShell says a folder does not exist.\nCheck the spelling of the folder name.\nRun ls to see which folders are available from your current location.\nRemember that relative paths depend on where you are starting.\n\n\nI cannot tell whether my file is saved.\nPress Ctrl + S.\nClose and reopen the file to confirm that your changes are still there.\n\n\nMy terminal is getting cluttered.\nType:\nclear\nThis clears the visible terminal screen.\nIt does not delete your files.\n\n\nMy terminal looks different.\nVS Code supports several different shells.\nCheck the terminal dropdown menu and make sure you are using PowerShell.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#optional-challenge-create-a-coding-journal",
+    "href": "lessons/module-00/lesson-04.html#optional-challenge-create-a-coding-journal",
+    "title": "Your Coding Workspace",
+    "section": "Optional challenge: Create a coding journal",
+    "text": "Optional challenge: Create a coding journal\nInside your resources folder, create a file called coding-journal.txt.\nWrite down:\n\nSomething new you learned today.\nA command you want to remember.\nSomething you are excited to learn next.\n\nYou can continue adding notes to this file throughout the course.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#knowledge-check",
+    "href": "lessons/module-00/lesson-04.html#knowledge-check",
+    "title": "Your Coding Workspace",
+    "section": "12. Knowledge check",
+    "text": "12. Knowledge check\nLet’s review what you learned today!\n\n  \n    Question 1\n  \n\n  \n    \n\n      \n        Which keyboard shortcut saves your current file?\n      \n\n      \n        \n        Ctrl + C\n      \n\n      \n        \n        Ctrl + S\n      \n\n      \n        \n        Ctrl + Z\n      \n\n    \n\n    \n      Check answer\n    \n    \n      Try again\n    \n    \n  \n\n\n\n  \n    Question 2\n  \n\n  \n    \n\n      \n        Which command moves you up one folder?\n      \n\n      \n        \n        cd ..\n      \n\n      \n        \n        ls\n      \n\n      \n        \n        Get-Location\n      \n\n    \n\n    \n      Check answer\n    \n    \n      Try again\n    \n    \n  \n\n\n\n  \n    Question 3\n  \n\n  \n    \n\n      \n        What is a relative file path?\n      \n\n      \n        \n        The complete location starting from a drive\n      \n\n      \n        \n        The letters at the end of a filename\n      \n\n      \n        \n        A location described relative to a starting folder\n      \n\n    \n\n    \n      Check answer\n    \n    \n      Try again",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#powershell-quick-reference",
+    "href": "lessons/module-00/lesson-04.html#powershell-quick-reference",
+    "title": "Your Coding Workspace",
+    "section": "PowerShell quick reference",
+    "text": "PowerShell quick reference\n\n\n\nCommand\nWhat it does\n\n\n\n\nGet-Location\nDisplay your current folder\n\n\npwd\nShort alternative to Get-Location\n\n\nGet-ChildItem\nList files and folders\n\n\nls\nShort alternative to Get-ChildItem\n\n\ncd practice\nMove into the practice folder\n\n\ncd ..\nMove up one folder\n\n\ncd .\nStay in the current folder\n\n\nclear\nClear the terminal screen\n\n\nquarto --version\nDisplay the installed Quarto version",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#you-dont-need-to-memorize-everything",
+    "href": "lessons/module-00/lesson-04.html#you-dont-need-to-memorize-everything",
+    "title": "Your Coding Workspace",
+    "section": "You don’t need to memorize everything!",
+    "text": "You don’t need to memorize everything!\nEven experienced programmers regularly look up commands and refer to their notes.\nUnderstanding what a command does is much more important than memorizing every possible command.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#lesson-summary",
+    "href": "lessons/module-00/lesson-04.html#lesson-summary",
+    "title": "Your Coding Workspace",
+    "section": "Lesson summary",
+    "text": "Lesson summary\nToday you learned how to:\n\nOpen a workspace in Visual Studio Code.\nNavigate the main areas of the editor.\nCreate, edit, rename, and save files.\nIdentify your current working directory.\nList files and folders using PowerShell.\nNavigate between folders using cd.\nUnderstand absolute and relative paths.\n\nYou also created your very first practice file!",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#before-moving-on",
+    "href": "lessons/module-00/lesson-04.html#before-moving-on",
+    "title": "Your Coding Workspace",
+    "section": "Before moving on",
+    "text": "Before moving on\n\nI can open my Website_Course folder in VS Code.\nI can create a new file.\nI can save and reopen a file.\nI can open the integrated terminal.\nI can identify my current working directory.\nI can list files and folders.\nI can navigate between folders.\nI understand absolute and relative paths.\nI have completed the knowledge checks.",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  },
+  {
+    "objectID": "lessons/module-00/lesson-04.html#congratulations-youve-finished-module-00",
+    "href": "lessons/module-00/lesson-04.html#congratulations-youve-finished-module-00",
+    "title": "Your Coding Workspace",
+    "section": "Congratulations! You’ve finished Module 00!",
+    "text": "Congratulations! You’ve finished Module 00!\nYou have accomplished something important.\nYou now have a fully prepared coding workspace, the tools you need to build websites, and the foundational computer skills that will help you throughout this course.\nThink about everything you have learned since opening the first lesson.\nYou are officially ready to start learning web development!\nIn Module 01, we will explore how websites work and begin writing our very first HTML webpage.\nI’m so proud of you for making it this far!\nLove,\nEmma",
+    "crumbs": [
+      "Home",
+      "Module 00 — Before We Begin",
+      "0.4 Your Coding Workspace"
+    ]
+  }
+]
