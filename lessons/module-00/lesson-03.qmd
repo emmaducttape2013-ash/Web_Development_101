@@ -1,0 +1,966 @@
+---
+title: "Installing Your Coding Tools"
+subtitle: "Module 00 · Lesson 03"
+sidebar: lessons
+toc: true
+---
+
+::: {.lesson-meta}
+Estimated time: 30–45 minutes | No previous coding experience required
+:::
+
+In our previous lesson, we created an organized workspace
+for our coding projects.
+
+Now we are going to install the tools that will allow
+us to start building websites!
+
+All of the tools we will use throughout this course
+are available for free. You do not need to purchase
+any software or sign up for a paid subscription.
+
+::: {.learning-objectives}
+
+## What you'll learn
+
+By the end of this lesson, you will be able to:
+
+- Identify which version of Windows you are using.
+- Understand what a code editor is.
+- Download and install Visual Studio Code.
+- Download and install Quarto.
+- Install the Quarto extension in Visual Studio Code.
+- Understand what a terminal is.
+- Run your first terminal command.
+- Verify that Quarto has been installed successfully.
+
+:::
+
+## 1. Checking your version of Windows
+
+Before installing our software, let's find out which
+version of Windows your computer is running.
+
+1. Press the Windows key and the R key together.
+2. A small window called Run should appear.
+3. Type the following:
+
+   `winver`
+
+4. Press Enter.
+
+A window should appear containing information about
+your version of Windows.
+
+::: {.expected-result}
+
+## What you should see
+
+The window should identify your operating system,
+such as Windows 10 or Windows 11.
+
+Make a note of which version you have.
+
+:::
+
+### Checking your system type
+
+We also need to determine which type of processor
+your computer uses.
+
+1. Open the Windows Start menu.
+2. Type About your PC.
+3. Open the corresponding settings page.
+4. Find the section labeled System type.
+
+Most Windows computers use an x64-based processor.
+Some newer computers use an ARM-based processor.
+
+This information will help you select the appropriate
+software installer.
+
+::: {.lesson-tip}
+
+## Helpful tip
+
+If you are unsure which installer to download,
+take a screenshot of your system information and
+ask Emma before continuing.
+
+Avoid sharing information such as your device ID
+or product ID.
+
+:::
+
+## 2. What is a code editor?
+
+You may already be familiar with programs such as
+Microsoft Word.
+
+Microsoft Word is a word processor. It is designed
+to help you create formatted documents containing
+text, photographs, tables, and other information.
+
+A code editor is a little different.
+
+A code editor allows us to write plain text files
+containing instructions that computers can understand.
+
+For example, this is a small piece of HTML code:
+
+```html
+<h1>Welcome to my website!</h1>
+<p>This is my first webpage.</p>
+```
+
+You do not need to understand this code yet.
+
+We will learn exactly what it means in a later lesson.
+
+A code editor provides helpful features such as:
+
+- Coloring different parts of your code.
+- Automatically indenting lines.
+- Suggesting code as you type.
+- Helping you identify mistakes.
+- Organizing your project files.
+
+The code editor we will use is called Visual Studio Code.
+
+You will often see it abbreviated as VS Code.
+
+::: {.vocabulary-box}
+
+## New vocabulary: Code editor
+
+A code editor is a program designed to help you
+write, edit, and organize computer code.
+
+We will use VS Code as our primary code editor
+throughout this course.
+
+:::
+
+## 3. Downloading Visual Studio Code
+
+Open your web browser and visit the official
+Visual Studio Code website:
+
+[Download Visual Studio Code](https://code.visualstudio.com/download){target="_blank"}
+
+Look for the Windows download options.
+
+For most Windows computers, the appropriate option
+will be the x64 User Installer.
+
+If your computer uses an ARM-based processor,
+choose the corresponding ARM64 installer.
+
+::: {.lesson-tip}
+
+## Helpful tip
+
+Always download software from its official website.
+
+Avoid advertisements or unfamiliar websites that
+offer alternative downloads.
+
+You do not need to pay for Visual Studio Code.
+
+:::
+
+Once the download is complete, open your Downloads
+folder in File Explorer.
+
+Look for the Visual Studio Code installer.
+
+Double-click the installer to begin.
+
+## 4. Installing Visual Studio Code
+
+The installation process may look slightly different
+depending on your version of Windows and the installer.
+
+Follow the instructions displayed on your screen.
+
+You may be asked to:
+
+1. Accept the license agreement.
+2. Choose an installation location.
+3. Select additional installation options.
+4. Confirm that you want to install the software.
+
+For the installation location, you can generally
+leave the default option unchanged.
+
+### Additional installation options
+
+If the installer provides the following options,
+I recommend enabling them:
+
+- Create a desktop icon.
+- Add Open with Code to the Windows Explorer
+  file context menu.
+- Add Open with Code to the Windows Explorer
+  directory context menu.
+- Add to PATH.
+
+These options will make VS Code easier to access
+throughout the course.
+
+You do not need to understand what PATH means yet.
+
+We will discuss it later in this lesson.
+
+Click Install and wait for the installation
+to finish.
+
+::: {.common-mistake}
+
+## Visual Studio Code versus Visual Studio
+
+Microsoft offers two different programs with
+similar names:
+
+- Visual Studio Code
+- Visual Studio
+
+For this course, we want Visual Studio Code.
+
+Visual Studio is a different program designed
+for other types of software development.
+
+You do not need to install both.
+
+:::
+
+## 5. Opening Visual Studio Code
+
+Once installation is complete, open VS Code.
+
+You can do this by:
+
+- Clicking its desktop icon, if you created one.
+- Searching for Visual Studio Code in the Start menu.
+
+The first time you open VS Code, you may see a
+welcome screen containing tutorials, settings,
+and customization options.
+
+Do not worry about understanding everything yet.
+
+We will explore the program together in our
+next lesson.
+
+::: {.expected-result}
+
+## What you should see
+
+Visual Studio Code should open successfully.
+
+You may see a welcome page and several icons
+along the left side of the window.
+
+Your colors may look different depending on
+the selected theme.
+
+:::
+
+::: {.optional-challenge}
+
+## Optional challenge: Choose a color theme
+
+VS Code allows you to customize its appearance.
+
+1. Open VS Code.
+2. Press Ctrl + Shift + P.
+3. Type Color Theme.
+4. Select Preferences: Color Theme.
+5. Explore the available themes.
+
+Choose whichever theme is most comfortable
+for your eyes.
+
+You can change it again at any time.
+
+:::
+
+## 6. What is Quarto?
+
+Quarto is a tool that helps us turn source documents
+into finished websites, reports, presentations,
+and other types of documents.
+
+Imagine that you are baking a cake.
+
+Your recipe contains the instructions.
+
+Your ingredients provide the materials.
+
+Your oven transforms those ingredients into
+the finished cake.
+
+Quarto works in a similar way.
+
+Our source files contain the instructions and
+materials for our website.
+
+Quarto processes those files and creates the
+finished webpages.
+
+The process of transforming our source files
+into finished webpages is called rendering.
+
+::: {.vocabulary-box}
+
+## New vocabulary: Rendering
+
+Rendering is the process of transforming source
+files into a finished output.
+
+For example, Quarto can render a source document
+into an HTML webpage.
+
+:::
+
+Although we are installing Quarto today, we will
+not begin building Quarto websites immediately.
+
+First, we will learn the fundamentals of HTML
+and CSS so that we understand how websites work.
+
+## 7. Downloading and installing Quarto
+
+Visit the official Quarto download page:
+
+[Download Quarto](https://quarto.org/docs/get-started/){target="_blank"}
+
+Find the download option for Windows that is
+appropriate for your computer.
+
+If you are unsure which option to choose,
+ask Emma before continuing.
+
+Once the download is complete:
+
+1. Open your Downloads folder.
+2. Locate the Quarto installer.
+3. Double-click the installer.
+4. Follow the installation instructions.
+5. Wait for the installation to finish.
+
+You can generally leave the default installation
+settings unchanged.
+
+::: {.lesson-tip}
+
+## Helpful tip
+
+Quarto is different from VS Code.
+
+VS Code is where we write our code.
+
+Quarto is a tool that processes our source files
+and creates finished documents or websites.
+
+We will use them together.
+
+:::
+
+## 8. Installing the Quarto extension in VS Code
+
+An extension is an optional addition to a program
+that provides extra features.
+
+VS Code has many extensions available.
+
+We are going to install the official Quarto
+extension to make working with Quarto easier.
+
+### Step 1: Open Extensions
+
+Open Visual Studio Code.
+
+Look at the vertical row of icons on the left
+side of the window.
+
+Find the Extensions icon, which resembles
+a group of small squares.
+
+You can also open Extensions using this shortcut:
+
+```{=html}
+<p><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd></p>
+```
+
+### Step 2: Search for Quarto
+
+In the Extensions search box, type:
+
+`Quarto`
+
+Look for the official Quarto extension published
+by Quarto.
+
+### Step 3: Install the extension
+
+Click the Install button.
+
+Wait for the installation to finish.
+
+::: {.expected-result}
+
+## What you should see
+
+The Quarto extension should appear in your list
+of installed extensions.
+
+Its extension page should indicate that it is
+installed, typically by showing options such
+as Disable or Uninstall.
+
+:::
+
+::: {.common-mistake}
+
+## The Quarto extension is not Quarto itself
+
+Installing the Quarto extension in VS Code does
+not replace installing Quarto on your computer.
+
+We need both:
+
+- The Quarto software installed on Windows.
+- The Quarto extension installed inside VS Code.
+
+:::
+
+## 9. What is a terminal?
+
+Most of the time, you interact with your computer
+by clicking buttons, opening folders, and selecting
+items from menus.
+
+This is called a graphical user interface, or GUI.
+
+There is another way to interact with your computer.
+
+Instead of clicking buttons, you can type instructions
+directly into a program called a terminal.
+
+For example, we can type a command that asks
+Quarto to tell us which version is installed.
+
+The terminal will display the result.
+
+::: {.vocabulary-box}
+
+## New vocabulary
+
+**Terminal:** A program that allows you to interact
+with your computer through typed commands.
+
+**Command:** An instruction that you type for
+your computer to execute.
+
+**Shell:** A program that interprets and runs
+the commands you type.
+
+**PowerShell:** A shell commonly used on
+Windows computers.
+
+:::
+
+The terminal may look unfamiliar at first.
+
+You do not need to memorize a large number of
+commands for this course.
+
+We will introduce them slowly, explain what they
+do, and practice them together.
+
+## 10. Opening PowerShell
+
+There are two convenient ways to open PowerShell.
+
+### Option 1: Open it from Windows
+
+1. Click the Start button.
+2. Type PowerShell.
+3. Open Windows PowerShell or PowerShell.
+
+You do not need to run it as an administrator
+for the commands in this lesson.
+
+### Option 2: Open it inside VS Code
+
+VS Code has its own built-in terminal.
+
+1. Open VS Code.
+2. Click Terminal in the top menu.
+3. Select New Terminal.
+
+A terminal panel should appear near the bottom
+of the VS Code window.
+
+On Windows, this will often use PowerShell.
+
+If a different shell opens, you can use the
+terminal's dropdown menu to select PowerShell.
+
+::: {.expected-result}
+
+## What you should see
+
+Your terminal may display something similar to:
+
+```text
+PS C:\Users\YourName>
+```
+
+This is called a command prompt.
+
+Your computer is waiting for you to type
+an instruction.
+
+Your actual username and folder location
+will probably be different.
+
+:::
+
+::: {.lesson-tip}
+
+## You do not need to type the prompt
+
+When you see an example such as:
+
+```text
+PS C:\Users\YourName> quarto --version
+```
+
+You only need to type:
+
+```powershell
+quarto --version
+```
+
+The part before the command is displayed
+automatically by your terminal.
+
+:::
+
+## 11. Running your first command
+
+We are going to verify that Quarto has been
+installed correctly.
+
+::: {.practice-exercise}
+
+## Try it yourself
+
+Open PowerShell.
+
+Type the following command:
+
+```powershell
+quarto --version
+```
+
+Press Enter.
+
+Congratulations! You have just run your first
+terminal command in this course.
+
+:::
+
+::: {.expected-result}
+
+## What you should see
+
+If Quarto is installed correctly, the terminal
+should display a version number.
+
+For example:
+
+```text
+1.8.0
+```
+
+Your version number may be different.
+
+That is perfectly fine.
+
+The important thing is that Quarto responds
+with a version number instead of an error.
+
+:::
+
+### Understanding the command
+
+Our command has two parts:
+
+| Part | Meaning |
+|---|---|
+| `quarto` | The program we want to use |
+| `--version` | An instruction asking for its version number |
+
+Many command-line programs have additional options
+that begin with one or two hyphens.
+
+These options are often called flags.
+
+::: {.vocabulary-box}
+
+## New vocabulary: Flag
+
+A flag is an option that changes what a
+command does.
+
+In our example, `--version` tells Quarto to
+display its version number.
+
+:::
+
+## 12. What is PATH?
+
+Earlier in this lesson, we encountered an
+installation option called Add to PATH.
+
+PATH is a setting on your computer that contains
+a list of locations where Windows should look
+for programs.
+
+When you type:
+
+```powershell
+quarto --version
+```
+
+Windows needs to find the Quarto program
+before it can run it.
+
+PATH helps Windows locate that program.
+
+Think of PATH as a list of places your computer
+knows to search.
+
+You do not need to manually change your PATH
+settings for this lesson unless we discover
+an installation problem.
+
+## 13. Troubleshooting
+
+### My installer will not open.
+
+Make sure the download has finished.
+
+Check that you downloaded the correct Windows
+installer for your computer.
+
+If Windows displays an unfamiliar security warning,
+do not bypass it. Ask Emma for help.
+
+### I cannot find Visual Studio Code.
+
+Open the Start menu and search for:
+
+`Visual Studio Code`
+
+You do not need a desktop icon to open the program.
+
+### Quarto is not recognized.
+
+You may see an error resembling:
+
+```text
+The term 'quarto' is not recognized...
+```
+
+This usually means Windows cannot locate
+the Quarto program.
+
+Try the following:
+
+1. Close all open terminal windows.
+2. Completely close Visual Studio Code.
+3. Reopen Visual Studio Code or PowerShell.
+4. Run `quarto --version` again.
+
+If the command still does not work, restart
+your computer and try again.
+
+If you continue to receive an error, check
+that you installed Quarto itself, rather than
+only installing the VS Code extension.
+
+Ask Emma for help before changing any
+system settings.
+
+### My version number is different.
+
+That is completely normal.
+
+Software is updated regularly.
+
+Your version number does not need to match
+the example exactly.
+
+### I accidentally typed the wrong command.
+
+Press Backspace to correct your typing.
+
+If you have already pressed Enter, you can
+simply type the correct command at the next prompt.
+
+Making typing mistakes is a normal part
+of learning to code.
+
+::: {.optional-challenge}
+
+## Optional challenge: Try another command
+
+Type the following into PowerShell:
+
+```powershell
+Get-Location
+```
+
+Press Enter.
+
+This command displays your current folder location.
+
+Does the displayed path remind you of what
+we learned in our previous lesson?
+
+We will explore folder navigation in the
+next lesson.
+
+:::
+
+## 14. Knowledge check
+
+Let's review what we learned today.
+
+```{=html}
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 1</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        What is the main purpose of Visual Studio Code?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q1"
+               data-correct="true"
+               data-feedback="VS Code is the editor where we write and organize our code.">
+        Writing and editing code
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q1"
+               data-feedback="A web browser displays finished webpages.">
+        Viewing finished websites
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q1"
+               data-feedback="File Explorer is the Windows program primarily used to manage files and folders.">
+        Managing Windows files and folders
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 2</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        What does rendering mean in Quarto?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q2"
+               data-feedback="Installing software makes a program available on your computer.">
+        Installing a new program
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q2"
+               data-correct="true"
+               data-feedback="Rendering transforms our source files into finished documents or webpages.">
+        Transforming source files into finished output
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q2"
+               data-feedback="Renaming a file changes its name, not its contents.">
+        Changing the name of a file
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 3</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        Which command displays the installed version of Quarto?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q3"
+               data-feedback="Get-Location displays your current folder location.">
+        Get-Location
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q3"
+               data-feedback="The preview command is used to preview Quarto documents and websites.">
+        quarto preview
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="tools-q3"
+               data-correct="true"
+               data-feedback="The --version flag asks Quarto to display its installed version number.">
+        quarto --version
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+```
+
+::: {.lesson-summary}
+
+## Lesson summary
+
+Today you learned that:
+
+- VS Code is a program used to write and edit code.
+- Quarto transforms source files into finished output.
+- Extensions provide additional features inside VS Code.
+- A terminal allows us to communicate with our
+  computer using typed commands.
+- PowerShell interprets and runs our commands.
+- Flags provide additional instructions to programs.
+- PATH helps Windows locate installed programs.
+
+You also installed your coding tools and ran
+your first terminal command!
+
+:::
+
+## Before moving on
+
+- [ ] I know which version of Windows I am using.
+- [ ] I have installed Visual Studio Code.
+- [ ] I can open Visual Studio Code.
+- [ ] I have installed Quarto.
+- [ ] I have installed the Quarto extension in VS Code.
+- [ ] I can open PowerShell.
+- [ ] I successfully ran `quarto --version`.
+- [ ] I have completed the knowledge checks.
+
+In our next lesson, we will explore Visual Studio
+Code, open our coding workspace, and create
+our very first practice file.
+
+You now have the tools you need to start coding!
+
+```{=html}
+<div class="lesson-completion"
+     data-lesson-id="00-03">
+
+  <h3>Ready to move on?</h3>
+
+  <p>
+    Once your coding tools are installed and you
+    have successfully verified your Quarto installation,
+    mark this lesson as complete.
+  </p>
+
+  <button type="button" class="complete-lesson">
+    Mark lesson as complete
+  </button>
+
+  <p class="completion-message"
+     aria-live="polite"></p>
+
+</div>
+
+<script src="../../scripts/quizzes.js"></script>
+<script src="../../scripts/progress.js"></script>
+<script src="../../scripts/sidebar.js"></script>
+```

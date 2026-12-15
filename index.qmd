@@ -1,0 +1,201 @@
+---
+toc: false
+page-layout: full
+title-block: false
+---
+
+::: {.course-hero}
+
+::: {.hero-label}
+LEARN AT YOUR OWN PACE
+:::
+
+# Your first website starts with one line of code.
+
+Learn how to build beautiful websites using HTML,
+CSS, and Quarto — no previous coding experience
+required.
+
+Whether you've never written a line of code or
+simply want to learn something new, this course
+will guide you every step of the way.
+
+[Start learning](lessons/module-00/lesson-01.qmd){.course-button}
+
+:::
+
+```{=html}
+
+<div class="course-stats">
+
+  <div class="stat-item">
+    <span class="stat-number">9</span>
+    <span class="stat-label">Modules</span>
+  </div>
+
+  <div class="stat-item">
+    <span class="stat-number">20</span>
+    <span class="stat-label">Lessons</span>
+  </div>
+
+  <div class="stat-item">
+    <span class="stat-number">100%</span>
+    <span class="stat-label">Self-paced</span>
+  </div>
+
+</div>
+```
+```{=html}
+<div class="course-dashboard">
+
+  <span class="dashboard-eyebrow">
+    YOUR COURSE PROGRESS
+  </span>
+
+  <h2 id="dashboard-greeting">
+    Welcome to the course!
+  </h2>
+
+  <p id="dashboard-message">
+    Your learning journey starts here.
+  </p>
+
+  <div class="dashboard-stats">
+
+    <span id="course-percentage">0%</span>
+
+    <span id="course-lesson-count">
+      0 lessons completed
+    </span>
+<button type="button" id="export-progress">
+  Download my progress report
+</button>
+  </div>
+
+  <div class="course-progress-track"
+       role="progressbar"
+       aria-label="Course completion"
+       aria-valuemin="0"
+       aria-valuemax="100"
+       aria-valuenow="0">
+
+    <div id="course-progress-fill"></div>
+
+  </div>
+
+  <div class="dashboard-next">
+
+    <span class="dashboard-next-label">
+      UP NEXT
+    </span>
+
+    <h3 id="next-lesson-title">
+      Before We Begin
+    </h3>
+
+    <p id="next-lesson-number"></p>
+
+    <a id="continue-learning"
+       href="lessons/module-00/lesson-01.html">
+      Start learning →
+    </a>
+
+  </div>
+
+</div>
+
+<section class="course-overview">
+
+  <h2>Your learning journey</h2>
+
+  <p>
+    Start at the beginning and work through
+    each module at your own pace.
+  </p>
+
+  <div class="module-grid">
+
+ <a class="module-card module-link"
+   data-module-id="00"
+   href="lessons/module-00/lesson-01.html">
+
+  <span class="module-number">MODULE 00</span>
+
+  <h3>Before We Begin</h3>
+
+  <p>Get your Windows computer ready for coding.</p>
+
+  <span class="module-duration">4 lessons</span>
+
+  <span class="module-action">Start learning →</span>
+
+</a>
+
+    <div class="module-card" data-module-id="01">
+      <span class="module-number">MODULE 01</span>
+      <h3>Getting Started</h3>
+      <p>Learn how websites work and write your first code.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="02">
+      <span class="module-number">MODULE 02</span>
+      <h3>Learning HTML</h3>
+      <p>Build webpages with text, images, and links.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="03">
+      <span class="module-number">MODULE 03</span>
+      <h3>Learning CSS</h3>
+      <p>Customize your website with colors and fonts.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="04">
+      <span class="module-number">MODULE 04</span>
+      <h3>Website Layouts</h3>
+      <p>Learn to arrange and organize your content.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="05">
+      <span class="module-number">MODULE 05</span>
+      <h3>Meet Quarto</h3>
+      <p>Create your first complete Quarto website.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="06">
+      <span class="module-number">MODULE 06</span>
+      <h3>Customizing Quarto</h3>
+      <p>Give your website its own unique personality.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="07">
+      <span class="module-number">MODULE 07</span>
+      <h3>Your Own Website</h3>
+      <p>Plan, design, and build an independent project.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+    <div class="module-card" data-module-id="08">
+      <span class="module-number">MODULE 08</span>
+      <h3>Going Live</h3>
+      <p>Publish your website and share it with others.</p>
+      <span class="module-duration">2 lessons</span>
+    </div>
+
+  </div>
+
+</section>
+
+```
+
+```{=html}
+<script src="scripts/course.js"></script>
+<script src="scripts/progress.js"></script>
+<script src="scripts/dashboard.js"></script>
+<script src="scripts/report.js"></script>
+```

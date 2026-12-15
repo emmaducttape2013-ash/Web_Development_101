@@ -1,0 +1,748 @@
+---
+title: "Getting Your Computer Ready"
+subtitle: "Module 00 · Lesson 02"
+sidebar: lessons
+toc: true
+---
+
+::: {.lesson-meta}
+Estimated time: 20–30 minutes | No coding required
+:::
+
+Before we start building websites, we need to learn
+how to organize the files that will make up our website.
+
+You may already be familiar with some of the concepts
+in this lesson. That's wonderful! Consider this a
+refresher before we move on to coding.
+
+::: {.learning-objectives}
+
+## What you'll learn
+
+By the end of this lesson, you will be able to:
+
+- Open and navigate Windows File Explorer.
+- Understand the difference between files and folders.
+- Recognize common file extensions.
+- Understand what a file path is.
+- Create an organized workspace for your coding projects.
+- Use a few helpful Windows keyboard shortcuts.
+
+:::
+
+## 1. What is a file?
+
+A file is a collection of information stored on your
+computer.
+
+You probably already use many different types of files
+every day without thinking about them.
+
+For example:
+
+- A photograph from your phone.
+- A Microsoft Word document.
+- A PDF containing a recipe.
+- A song saved on your computer.
+
+Websites are also made up of files!
+
+Instead of containing only photographs or documents,
+website files can contain instructions that tell a
+web browser what to display and how to display it.
+
+## 2. What is a folder?
+
+A folder is a container that helps you organize files.
+
+Imagine a filing cabinet in your home. Inside the
+cabinet are folders containing different documents.
+
+Your computer works in a similar way.
+
+A folder can contain files, other folders, or both.
+
+For example:
+
+```text
+Documents/
+├── Recipes/
+│   ├── Bread.docx
+│   └── Cookies.pdf
+├── Family_Photos/
+│   └── Vacation.jpg
+└── Shopping_List.txt
+```
+
+The Documents folder contains two smaller folders
+and one text file.
+
+::: {.vocabulary-box}
+
+## New vocabulary
+
+**Directory:** Another word for a folder.
+
+Programmers often use the word directory instead of
+folder. Both words refer to the same basic concept.
+
+:::
+
+## 3. Opening File Explorer
+
+File Explorer is a program built into Windows that
+allows you to view, organize, and manage your files.
+
+There are several ways to open it.
+
+### Option 1: Use the taskbar
+
+Look for a yellow folder icon near the bottom of
+your screen. Click it to open File Explorer.
+
+### Option 2: Use a keyboard shortcut
+
+Press the Windows key and the E key at the same time.
+
+```{=html}
+<p><kbd>Windows</kbd> + <kbd>E</kbd></p>
+```
+
+### Option 3: Use the Start menu
+
+1. Click the Start button.
+2. Type File Explorer.
+3. Click the File Explorer application.
+
+::: {.lesson-tip}
+
+## Helpful tip
+
+When instructions tell you to press two keys together,
+hold down the first key while pressing the second.
+
+For example, hold down the Windows key, press E,
+and then release both keys.
+
+:::
+
+## 4. Exploring File Explorer
+
+When File Explorer opens, you will usually see a
+navigation panel on the left and a larger area
+displaying files and folders on the right.
+
+Some common locations include:
+
+| Location | What it contains |
+|---|---|
+| Desktop | Files and folders on your desktop |
+| Documents | Documents and other personal files |
+| Downloads | Files downloaded from the internet |
+| Pictures | Photographs and other images |
+| This PC | Drives and storage on your computer |
+
+Clicking a folder opens it and displays its contents.
+
+You can use the back arrow near the top of File
+Explorer to return to the previous location.
+
+::: {.practice-exercise}
+
+## Try it yourself
+
+1. Open File Explorer.
+2. Find your Documents folder.
+3. Click it to view its contents.
+4. Open your Downloads folder.
+5. Use the back arrow to return to Documents.
+
+Take a moment to explore. Simply opening folders
+will not delete or change your files.
+
+:::
+
+## 5. Understanding file extensions
+
+Look at the following filenames:
+
+```text
+recipe.docx
+vacation.jpg
+instructions.pdf
+notes.txt
+```
+
+Notice the letters after the final period.
+
+These are called file extensions.
+
+A file extension helps your computer identify
+what kind of file it is.
+
+Throughout this course, we will encounter several
+new file extensions.
+
+| Extension | Type of file |
+|---|---|
+| `.txt` | Plain text file |
+| `.html` | Webpage |
+| `.css` | Website styling instructions |
+| `.qmd` | Quarto document |
+| `.yml` | Configuration file |
+| `.jpg` | Image |
+| `.png` | Image |
+
+You do not need to memorize these yet.
+
+We will introduce each one when we begin using it.
+
+::: {.vocabulary-box}
+
+## New vocabulary: File extension
+
+A file extension is the part of a filename that
+appears after its final period.
+
+In the filename `index.html`, the extension is `.html`.
+
+The filename and extension are both important when
+creating websites.
+
+:::
+
+## 6. Showing file extensions in Windows
+
+Windows sometimes hides familiar file extensions.
+
+For everyday computer use, this may not be a problem.
+However, when coding, we need to see the complete
+filename.
+
+### If you have Windows 11
+
+1. Open File Explorer.
+2. Click View in the toolbar.
+3. Move your mouse over Show.
+4. Select File name extensions.
+
+### If you have Windows 10
+
+1. Open File Explorer.
+2. Click the View tab near the top.
+3. Find the checkbox labeled File name extensions.
+4. Make sure it is checked.
+
+::: {.expected-result}
+
+## What you should see
+
+Files should now display their full names, including
+extensions such as `.docx`, `.jpg`, or `.txt`.
+
+If extensions were already visible, you may not notice
+any changes.
+
+:::
+
+::: {.common-mistake}
+
+## Why is this important?
+
+Imagine that you create a text file and name it
+`index.html`.
+
+If Windows is hiding file extensions, the actual
+filename might be:
+
+`index.html.txt`
+
+This is still a text file, not an HTML file.
+
+By showing file extensions, we can easily identify
+and prevent this mistake.
+
+:::
+
+## 7. Understanding file paths
+
+Every file on your computer has a location.
+
+A file path describes that location.
+
+Think of a file path like a mailing address.
+
+A mailing address tells you how to find a particular
+house. A file path tells your computer how to find
+a particular file.
+
+Here is an example of a Windows file path:
+
+```text
+C:\Users\YourName\Documents\Website_Course
+```
+
+Let's break this down.
+
+| Part | Meaning |
+|---|---|
+| `C:\` | The main storage drive in this example |
+| `Users` | A folder containing user profiles |
+| `YourName` | Your personal user folder |
+| `Documents` | Your Documents folder |
+| `Website_Course` | Our new coding workspace |
+
+Your actual file path may look different.
+
+For example, if your Documents folder is connected
+to OneDrive, your path may contain the word OneDrive.
+
+That is perfectly fine.
+
+::: {.lesson-tip}
+
+## Finding your current file path
+
+When you are inside a folder in File Explorer,
+click the address bar near the top of the window.
+
+Windows will usually display the full path to your
+current location.
+
+You do not need to memorize the path. You just need
+to understand what it represents.
+
+:::
+
+## 8. Creating your coding workspace
+
+Now we are going to create a special folder for
+everything you make throughout this course.
+
+Keeping your projects together will make them much
+easier to find later.
+
+::: {.practice-exercise}
+
+## Try it yourself: Create your course folder
+
+1. Open File Explorer.
+2. Navigate to your Documents folder.
+3. Right-click an empty area.
+4. Select New, then Folder.
+5. Type the following name:
+
+   `Website_Course`
+
+6. Press Enter.
+7. Double-click your new folder to open it.
+
+Congratulations! You have created your coding workspace.
+
+:::
+
+### Create your practice folders
+
+Inside Website_Course, create three more folders:
+
+- `practice`
+- `projects`
+- `resources`
+
+You can repeat the same steps you used to create
+your first folder.
+
+::: {.expected-result}
+
+## What you should see
+
+Your folder structure should look like this:
+
+```text
+Documents/
+└── Website_Course/
+    ├── practice/
+    ├── projects/
+    └── resources/
+```
+
+We will use these folders throughout the course.
+
+:::
+
+Here is what each folder will be used for:
+
+| Folder | Purpose |
+|---|---|
+| practice | Small coding exercises |
+| projects | Complete websites you create |
+| resources | Notes, images, and helpful materials |
+
+## 9. Naming files and folders
+
+When building websites, it is helpful to follow
+consistent naming habits.
+
+Although Windows allows spaces in filenames, spaces
+can make website file paths more complicated.
+
+Compare these examples:
+
+| Less convenient | Easier to work with |
+|---|---|
+| My First Website | my-first-website |
+| Family Photo 1.jpg | family-photo-1.jpg |
+| My Styles.css | my-styles.css |
+| About Me.html | about-me.html |
+
+For website files, we will generally use lowercase
+letters and hyphens or underscores instead of spaces.
+
+This is a helpful convention, not a requirement for
+every file on your computer.
+
+::: {.lesson-tip}
+
+## Why lowercase letters?
+
+Windows often treats uppercase and lowercase
+filenames as equivalent.
+
+However, some computers that host websites treat
+them as different filenames.
+
+Using consistent lowercase names helps prevent
+problems when we eventually publish our websites.
+
+:::
+
+## 10. Helpful keyboard shortcuts
+
+Keyboard shortcuts allow you to perform common
+actions without navigating through menus.
+
+Here are a few that will be useful throughout
+this course.
+
+```{=html}
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><kbd>Windows</kbd> + <kbd>E</kbd></td>
+      <td>Open File Explorer</td>
+    </tr>
+    <tr>
+      <td><kbd>Ctrl</kbd> + <kbd>C</kbd></td>
+      <td>Copy</td>
+    </tr>
+    <tr>
+      <td><kbd>Ctrl</kbd> + <kbd>V</kbd></td>
+      <td>Paste</td>
+    </tr>
+    <tr>
+      <td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td>
+      <td>Undo</td>
+    </tr>
+    <tr>
+      <td><kbd>Ctrl</kbd> + <kbd>S</kbd></td>
+      <td>Save a document in an editor</td>
+    </tr>
+    <tr>
+      <td><kbd>F2</kbd></td>
+      <td>Rename a selected file or folder</td>
+    </tr>
+    <tr>
+      <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>N</kbd></td>
+      <td>Create a new folder in File Explorer</td>
+    </tr>
+    <tr>
+      <td><kbd>Windows</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></td>
+      <td>Capture part of your screen</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+You do not need to memorize all of these.
+
+You can always return to this lesson if you forget
+a shortcut.
+
+::: {.optional-challenge}
+
+## Optional challenge
+
+Try creating a new folder inside your practice folder
+using only the keyboard shortcut:
+
+Ctrl + Shift + N
+
+Name it `lesson-00-02`.
+
+If you can do this, you have already learned a useful
+shortcut that many programmers use regularly!
+
+:::
+
+## 11. Troubleshooting
+
+### I cannot find my Documents folder.
+
+Try clicking the address bar in File Explorer and
+typing:
+
+```text
+shell:Personal
+```
+
+Press Enter. This should open your personal
+Documents folder.
+
+### I cannot see file extensions.
+
+Return to Section 6 and check that File name
+extensions is enabled.
+
+### I accidentally gave a folder the wrong name.
+
+Select the folder and press F2.
+
+Type the correct name and press Enter.
+
+### My computer looks different from the instructions.
+
+Windows 10 and Windows 11 have slightly different
+menus and appearances.
+
+If you are unsure which version you have, press
+Windows + R, type `winver`, and press Enter.
+
+You can also send Emma a screenshot if you need help.
+
+## 12. Knowledge check
+
+Let's review what you have learned!
+
+```{=html}
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 1</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>What is a directory?</legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q1"
+               data-feedback="A browser is a program used to view websites.">
+        A web browser
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q1"
+               data-correct="true"
+               data-feedback="A directory is another name for a folder.">
+        Another name for a folder
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q1"
+               data-feedback="A file extension identifies the type of file.">
+        A file extension
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 2</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        What is the file extension in index.html?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q2"
+               data-feedback="Index is the name before the extension.">
+        index
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q2"
+               data-correct="true"
+               data-feedback="The .html extension identifies an HTML file.">
+        .html
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q2"
+               data-feedback="This is the extension for a plain text file.">
+        .txt
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Question 3</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        What does a file path tell us?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q3"
+               data-feedback="File size tells us how much storage a file uses.">
+        How large a file is
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q3"
+               data-feedback="A file's contents determine what information it holds.">
+        What is written inside a file
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="files-q3"
+               data-correct="true"
+               data-feedback="A file path describes where a file or folder is located.">
+        Where a file or folder is located
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite" hidden></div>
+
+  </div>
+
+</div>
+```
+
+::: {.lesson-summary}
+
+## Lesson summary
+
+Today you learned that:
+
+- Files store information on your computer.
+- Folders help organize files.
+- A directory is another name for a folder.
+- File extensions identify different types of files.
+- File paths describe where files are located.
+- Organizing your coding projects makes them easier
+  to manage.
+
+You also created your very own coding workspace!
+
+:::
+
+## Before moving on
+
+- [ ] I can open File Explorer.
+- [ ] I understand the difference between files and folders.
+- [ ] I have enabled file name extensions.
+- [ ] I understand what a file path represents.
+- [ ] I have created my Website_Course folder.
+- [ ] I have created my three practice folders.
+- [ ] I have completed the knowledge checks.
+
+In the next lesson, we will install the tools needed
+to start writing code.
+
+You are one step closer to creating your first website!
+
+```{=html}
+<div class="lesson-completion"
+     data-lesson-id="00-02">
+
+  <h3>Ready to move on?</h3>
+
+  <p>
+    Once you feel comfortable with everything
+    covered in this lesson, mark it as complete.
+  </p>
+
+  <button type="button" class="complete-lesson">
+    Mark lesson as complete
+  </button>
+
+  <p class="completion-message"
+     aria-live="polite"></p>
+
+</div>
+
+<script src="../../scripts/quizzes.js"></script>
+<script src="../../scripts/progress.js"></script>
+<script src="../../scripts/sidebar.js"></script>
+```

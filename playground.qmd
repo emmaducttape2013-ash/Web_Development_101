@@ -1,0 +1,66 @@
+---
+title: "Coding Playground"
+toc: false
+page-layout: full
+sidebar: false
+---
+
+Welcome to your coding playground!
+
+This is a place to experiment with HTML and CSS.
+Feel free to change anything. You can always reset
+your code and start again.
+
+```{=html}
+<div class="coding-playground">
+
+  <div class="playground-header">
+    <h3>Try it yourself</h3>
+    <button type="button" class="reset-code">
+      Reset code
+    </button>
+  </div>
+
+  <div class="playground-grid">
+
+    <div class="editor-panel">
+
+      <label>HTML</label>
+
+      <textarea class="html-editor"
+                aria-label="HTML code"
+                spellcheck="false"><h1>Hello, world!</h1>
+<p>This is my first website.</p></textarea>
+
+      <label>CSS</label>
+
+      <textarea class="css-editor"
+                aria-label="CSS code"
+                spellcheck="false">body {
+  background-color: #f7f4ec;
+  font-family: Georgia, serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #294b40;
+}</textarea>
+
+    </div>
+
+    <div class="preview-panel">
+
+      <label>Live preview</label>
+
+      <iframe class="live-preview"
+              title="Live website preview"
+              sandbox=""></iframe>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="scripts/playground.js"></script>
+```

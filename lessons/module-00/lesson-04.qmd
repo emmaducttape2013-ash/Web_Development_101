@@ -1,0 +1,1001 @@
+---
+title: "Your Coding Workspace"
+subtitle: "Module 00 · Lesson 04"
+sidebar: lessons
+toc: true
+---
+
+::: {.lesson-meta}
+Estimated time: 30–45 minutes | Hands-on practice
+:::
+
+Welcome to the final lesson of our introductory module!
+
+So far, you have learned how to organize your files,
+created a coding workspace, installed your coding
+tools, and successfully run your first terminal command.
+
+Today, we are going to bring all of those skills
+together.
+
+By the end of this lesson, you will have created
+your very first file using Visual Studio Code!
+
+::: {.learning-objectives}
+
+## What you'll learn
+
+By the end of this lesson, you will be able to:
+
+- Open a project folder in Visual Studio Code.
+- Identify the main areas of the VS Code interface.
+- Create, edit, save, and rename files.
+- Understand the difference between absolute and
+  relative file paths.
+- Navigate folders using PowerShell.
+- Understand the concept of a working directory.
+- Create your first practice document.
+
+:::
+
+## 1. Opening your coding workspace
+
+In Lesson 0.2, we created a folder called
+Website_Course inside your Documents folder.
+
+Today, we are going to open that folder in VS Code.
+
+1. Open Visual Studio Code.
+2. Click File in the top menu.
+3. Select Open Folder.
+4. Navigate to your Documents folder.
+5. Select the Website_Course folder.
+6. Click Select Folder.
+
+VS Code may ask whether you trust the authors
+of the files in this folder.
+
+Because this is your own folder that you created,
+you can choose to trust it.
+
+Only trust folders when you know where their
+contents came from.
+
+::: {.expected-result}
+
+## What you should see
+
+The left side of VS Code should display your
+Website_Course folder and its contents:
+
+```text
+Website_Course/
+├── practice/
+├── projects/
+└── resources/
+```
+
+If you can see these three folders, you have
+successfully opened your coding workspace!
+
+:::
+
+::: {.vocabulary-box}
+
+## New vocabulary: Workspace
+
+A workspace is the collection of files and folders
+that you are currently working with in your editor.
+
+Opening a folder in VS Code allows you to access
+all of its contents without opening each file
+individually.
+
+:::
+
+## 2. Exploring Visual Studio Code
+
+VS Code may look a little overwhelming at first.
+
+There are many buttons, menus, and panels, but we
+only need to understand a few of them to get started.
+
+### The activity bar
+
+The activity bar is the vertical row of icons,
+usually located on the far left side of VS Code.
+
+These icons allow you to switch between different
+tools.
+
+Some common tools include:
+
+| Tool | Purpose |
+|---|---|
+| Explorer | View and organize your files |
+| Search | Find text within your files |
+| Source Control | Track changes to your code |
+| Run and Debug | Run and troubleshoot programs |
+| Extensions | Install additional editor features |
+
+For now, we will primarily use Explorer and
+Extensions.
+
+### The Explorer panel
+
+The Explorer panel displays the files and folders
+inside your workspace.
+
+Click the arrow beside a folder to expand it.
+
+Click the arrow again to collapse it.
+
+Clicking a file opens it in the editor.
+
+### The editor area
+
+The editor is the large central area where you
+write and edit your files.
+
+You can have multiple files open at the same time.
+
+Each open file has its own tab near the top of
+the editor.
+
+This is similar to having multiple tabs open
+in your web browser.
+
+### The terminal
+
+The terminal allows you to type commands without
+leaving VS Code.
+
+To open it:
+
+1. Click Terminal in the top menu.
+2. Select New Terminal.
+
+The terminal usually appears near the bottom
+of the window.
+
+### The status bar
+
+The status bar is located along the bottom of
+the VS Code window.
+
+It displays information about your current file
+and editor settings.
+
+We will learn more about this as we begin coding.
+
+::: {.lesson-tip}
+
+## Helpful tip
+
+If you accidentally close a panel, don't worry!
+
+You can usually reopen it using the View menu
+at the top of VS Code.
+
+Exploring the interface is a normal part of
+learning a new program.
+
+:::
+
+## 3. Creating your first practice file
+
+Let's create a plain text file.
+
+We are not writing website code quite yet.
+Instead, we are practicing the process of
+creating and saving a file.
+
+::: {.practice-exercise}
+
+## Try it yourself
+
+1. Find the practice folder in the Explorer panel.
+2. Right-click the practice folder.
+3. Select New Folder.
+4. Name the folder `lesson-00-04`.
+5. Right-click your new folder.
+6. Select New File.
+7. Name the file `hello.txt`.
+8. Press Enter.
+
+Your new file should open in the editor.
+
+Type the following text:
+
+```text
+Hello, world!
+
+This is my first file in Visual Studio Code.
+
+I am learning how to build websites!
+```
+
+:::
+
+Congratulations! You have created your first
+practice file.
+
+## 4. Saving your work
+
+Creating a file and saving its contents are
+two different things.
+
+When you make changes to a file, VS Code may
+display a small circle on the file's tab.
+
+This usually means that your changes have
+not been saved yet.
+
+To save your file, press:
+
+```{=html}
+<p><kbd>Ctrl</kbd> + <kbd>S</kbd></p>
+```
+
+You can also click File, then Save.
+
+::: {.expected-result}
+
+## What you should see
+
+After saving your file, the unsaved changes
+indicator should disappear.
+
+Your text is now stored in the file on
+your computer.
+
+:::
+
+::: {.practice-exercise}
+
+## Try it yourself: Test your saved file
+
+1. Save your hello.txt file.
+2. Close its editor tab.
+3. Find hello.txt in the Explorer panel.
+4. Click the file to open it again.
+
+Is your text still there?
+
+If it is, you successfully saved your work!
+
+:::
+
+::: {.lesson-tip}
+
+## Auto Save
+
+VS Code has an optional feature called Auto Save.
+
+When enabled, VS Code can automatically save
+changes to your files.
+
+You can find this option under the File menu.
+
+For now, I recommend practicing Ctrl + S so
+that saving your work becomes a familiar habit.
+
+:::
+
+## 5. Editing and renaming files
+
+You can change the contents of a file at any time.
+
+Try adding the following sentence to hello.txt:
+
+```text
+I successfully created and saved my first file!
+```
+
+Remember to save your changes.
+
+### Renaming a file
+
+You can also change the name of a file without
+changing its contents.
+
+1. Right-click hello.txt in the Explorer panel.
+2. Select Rename.
+3. Change the name to `my-first-file.txt`.
+4. Press Enter.
+
+Your text should remain exactly the same.
+
+::: {.common-mistake}
+
+## Be careful when changing file extensions
+
+Changing a filename from hello.txt to notes.txt
+does not change the type of file.
+
+However, changing hello.txt to hello.jpg does
+not magically turn your text into a photograph.
+
+A file's extension should match the kind of
+information it contains.
+
+:::
+
+## 6. Your current folder location
+
+In our previous lesson, we learned that PowerShell
+allows us to communicate with our computer using
+typed commands.
+
+Whenever we use a terminal, we are working from
+a particular folder.
+
+This folder is called our current working directory.
+
+Open a new terminal inside VS Code.
+
+Type the following command and press Enter:
+
+```powershell
+Get-Location
+```
+
+::: {.expected-result}
+
+## What you should see
+
+Your terminal may display something similar to:
+
+```text
+Path
+----
+C:\Users\YourName\Documents\Website_Course
+```
+
+Your actual path may be different.
+
+If you opened the Website_Course folder in VS Code,
+a new terminal will normally start in that folder.
+
+:::
+
+::: {.vocabulary-box}
+
+## New vocabulary: Working directory
+
+The working directory is the folder that your
+terminal is currently working from.
+
+Many commands operate on files and folders
+relative to this location.
+
+Knowing your working directory helps you
+understand where your commands will operate.
+
+:::
+
+## 7. Listing files and folders
+
+We can use PowerShell to see what is inside
+our current folder.
+
+Type:
+
+```powershell
+Get-ChildItem
+```
+
+Press Enter.
+
+PowerShell should display a list of the files
+and folders in your current location.
+
+You may see additional information, such as
+file sizes and modification dates.
+
+For now, focus on the names.
+
+You can also use the shorter command:
+
+```powershell
+ls
+```
+
+In PowerShell, ls is an alternative name
+for Get-ChildItem.
+
+::: {.vocabulary-box}
+
+## New vocabulary: Alias
+
+An alias is an alternative name for a command.
+
+For example, ls is an alias for Get-ChildItem
+in PowerShell.
+
+Aliases allow us to type commonly used
+commands more quickly.
+
+:::
+
+## 8. Moving between folders
+
+We can change our working directory using
+the Set-Location command.
+
+Its commonly used alias is cd.
+
+The letters cd stand for change directory.
+
+If you are currently inside Website_Course,
+type:
+
+```powershell
+cd practice
+```
+
+Press Enter.
+
+You have now moved into the practice folder.
+
+To confirm your location, type:
+
+```powershell
+Get-Location
+```
+
+Your path should now end with:
+
+```text
+Website_Course\practice
+```
+
+### Moving into another folder
+
+Earlier, we created a folder called lesson-00-04
+inside the practice folder.
+
+Type:
+
+```powershell
+cd lesson-00-04
+```
+
+Now list the contents of this folder:
+
+```powershell
+ls
+```
+
+You should see my-first-file.txt.
+
+### Moving back to the parent folder
+
+To move up one folder, type:
+
+```powershell
+cd ..
+```
+
+The two periods represent the parent directory,
+which is the folder containing your current folder.
+
+Run the command again to return to Website_Course.
+
+::: {.practice-exercise}
+
+## Try it yourself
+
+Starting inside Website_Course, use the terminal to:
+
+1. Move into the practice folder.
+2. Move into the lesson-00-04 folder.
+3. List the files in that folder.
+4. Return to the practice folder.
+5. Return to Website_Course.
+6. Confirm your final location using Get-Location.
+
+You can repeat this exercise as many times
+as you like.
+
+These commands only navigate and display information.
+They do not delete or modify your files.
+
+:::
+
+## 9. Absolute and relative paths
+
+There are two common ways to describe the
+location of a file or folder.
+
+### Absolute paths
+
+An absolute path describes the complete location
+of a file or folder.
+
+For example:
+
+```text
+C:\Users\YourName\Documents\Website_Course\practice
+```
+
+This path identifies the folder starting from
+the storage drive.
+
+It does not depend on your current location.
+
+### Relative paths
+
+A relative path describes a location starting
+from your current folder.
+
+If you are already inside Website_Course,
+you can refer to the practice folder simply as:
+
+```text
+practice
+```
+
+Both examples can refer to the same folder.
+
+The difference is where the instructions begin.
+
+Think of it like giving someone directions.
+
+An absolute path is like providing a complete
+street address.
+
+A relative path is like saying, "Go into the
+next room."
+
+The second instruction only makes sense if
+you know where you are starting.
+
+### Special path symbols
+
+| Symbol | Meaning |
+|---|---|
+| `.` | The current folder |
+| `..` | The parent folder |
+| `\` | Windows path separator |
+| `/` | Common path separator in website URLs |
+
+Understanding relative paths will be especially
+important when we begin connecting HTML files,
+CSS files, and images.
+
+::: {.lesson-tip}
+
+## Paths containing spaces
+
+If a folder name contains spaces, you can
+surround its path with quotation marks.
+
+For example:
+
+```powershell
+cd "My First Website"
+```
+
+The quotation marks tell PowerShell to treat
+the entire folder name as one item.
+
+:::
+
+## 10. Practice terminal
+
+Before continuing, try practicing your new
+commands using the simulated terminal below.
+
+This terminal is not connected to your actual
+computer. It contains a small imaginary folder
+structure that you can safely explore.
+
+Try using:
+
+- Get-Location
+- ls
+- cd practice
+- cd lesson-00-04
+- cd ..
+- clear
+
+You can reset the simulator whenever you want
+to start over.
+
+```{=html}
+<div class="terminal-simulator">
+
+  <div class="terminal-header">
+
+    <span>PowerShell Practice Terminal</span>
+
+    <button type="button" class="terminal-reset">
+      Reset
+    </button>
+
+  </div>
+
+  <div class="terminal-files"></div>
+
+  <div class="terminal-output"
+       role="log"
+       aria-live="polite"></div>
+
+  <form class="terminal-form">
+
+    <label class="terminal-prompt"></label>
+
+    <div class="terminal-input-row">
+
+      <input type="text"
+             class="terminal-input"
+             aria-label="Practice terminal command"
+             placeholder="Type a command..."
+             autocomplete="off"
+             spellcheck="false">
+
+      <button type="submit" class="terminal-run">
+        Run
+      </button>
+
+    </div>
+
+  </form>
+
+  <div class="terminal-shortcuts">
+
+    <button type="button" data-command="help">
+      help
+    </button>
+
+    <button type="button" data-command="Get-Location">
+      Get-Location
+    </button>
+
+    <button type="button" data-command="ls">
+      ls
+    </button>
+
+    <button type="button" data-command="cd practice">
+      cd practice
+    </button>
+
+    <button type="button" data-command="cd lesson-00-04">
+      cd lesson-00-04
+    </button>
+
+    <button type="button" data-command="cd ..">
+      cd ..
+    </button>
+
+    <button type="button" data-command="clear">
+      clear
+    </button>
+
+  </div>
+
+</div>
+
+<script src="../../scripts/terminal.js"></script>
+```
+
+
+## 11. Troubleshooting
+
+### I cannot see my files in VS Code.
+
+Make sure you have opened the Website_Course
+folder rather than an individual file.
+
+Use File, then Open Folder, to reopen your
+workspace if necessary.
+
+### My terminal is in the wrong folder.
+
+Run Get-Location to determine your current
+location.
+
+Use cd to navigate to the correct folder,
+or open a new terminal after opening the
+correct workspace in VS Code.
+
+### PowerShell says a folder does not exist.
+
+Check the spelling of the folder name.
+
+Run ls to see which folders are available
+from your current location.
+
+Remember that relative paths depend on
+where you are starting.
+
+### I cannot tell whether my file is saved.
+
+Press Ctrl + S.
+
+Close and reopen the file to confirm that
+your changes are still there.
+
+### My terminal is getting cluttered.
+
+Type:
+
+```powershell
+clear
+```
+
+This clears the visible terminal screen.
+
+It does not delete your files.
+
+### My terminal looks different.
+
+VS Code supports several different shells.
+
+Check the terminal dropdown menu and make
+sure you are using PowerShell.
+
+::: {.optional-challenge}
+
+## Optional challenge: Create a coding journal
+
+Inside your resources folder, create a file
+called `coding-journal.txt`.
+
+Write down:
+
+- Something new you learned today.
+- A command you want to remember.
+- Something you are excited to learn next.
+
+You can continue adding notes to this file
+throughout the course.
+
+:::
+
+## 12. Knowledge check
+
+Let's review what you learned today!
+
+```{=html}
+<div class="lesson-quiz">
+  <div class="quiz-header">
+    <h3>Question 1</h3>
+  </div>
+
+  <div class="quiz-body">
+    <fieldset class="quiz-question">
+
+      <legend>
+        Which keyboard shortcut saves your current file?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q1"
+               data-feedback="Ctrl + C copies selected information.">
+        Ctrl + C
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q1"
+               data-correct="true"
+               data-feedback="Ctrl + S saves your current file.">
+        Ctrl + S
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q1"
+               data-feedback="Ctrl + Z usually undoes your last action.">
+        Ctrl + Z
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+    <div class="quiz-feedback" aria-live="polite" hidden></div>
+  </div>
+</div>
+
+<div class="lesson-quiz">
+  <div class="quiz-header">
+    <h3>Question 2</h3>
+  </div>
+
+  <div class="quiz-body">
+    <fieldset class="quiz-question">
+
+      <legend>
+        Which command moves you up one folder?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q2"
+               data-correct="true"
+               data-feedback="The two periods represent the parent folder.">
+        cd ..
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q2"
+               data-feedback="ls lists the contents of your current folder.">
+        ls
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q2"
+               data-feedback="Get-Location displays your current location.">
+        Get-Location
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+    <div class="quiz-feedback" aria-live="polite" hidden></div>
+  </div>
+</div>
+
+<div class="lesson-quiz">
+  <div class="quiz-header">
+    <h3>Question 3</h3>
+  </div>
+
+  <div class="quiz-body">
+    <fieldset class="quiz-question">
+
+      <legend>
+        What is a relative file path?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q3"
+               data-feedback="An absolute path describes the complete location.">
+        The complete location starting from a drive
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q3"
+               data-feedback="A file extension identifies the type of file.">
+        The letters at the end of a filename
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio" name="workspace-q3"
+               data-correct="true"
+               data-feedback="A relative path describes a location from a starting folder.">
+        A location described relative to a starting folder
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+    <div class="quiz-feedback" aria-live="polite" hidden></div>
+  </div>
+</div>
+```
+
+## PowerShell quick reference
+
+| Command | What it does |
+|---|---|
+| `Get-Location` | Display your current folder |
+| `pwd` | Short alternative to Get-Location |
+| `Get-ChildItem` | List files and folders |
+| `ls` | Short alternative to Get-ChildItem |
+| `cd practice` | Move into the practice folder |
+| `cd ..` | Move up one folder |
+| `cd .` | Stay in the current folder |
+| `clear` | Clear the terminal screen |
+| `quarto --version` | Display the installed Quarto version |
+
+::: {.lesson-tip}
+
+## You don't need to memorize everything!
+
+Even experienced programmers regularly look up
+commands and refer to their notes.
+
+Understanding what a command does is much more
+important than memorizing every possible command.
+
+:::
+
+
+::: {.lesson-summary}
+
+## Lesson summary
+
+Today you learned how to:
+
+- Open a workspace in Visual Studio Code.
+- Navigate the main areas of the editor.
+- Create, edit, rename, and save files.
+- Identify your current working directory.
+- List files and folders using PowerShell.
+- Navigate between folders using cd.
+- Understand absolute and relative paths.
+
+You also created your very first practice file!
+
+:::
+
+## Before moving on
+
+- [ ] I can open my Website_Course folder in VS Code.
+- [ ] I can create a new file.
+- [ ] I can save and reopen a file.
+- [ ] I can open the integrated terminal.
+- [ ] I can identify my current working directory.
+- [ ] I can list files and folders.
+- [ ] I can navigate between folders.
+- [ ] I understand absolute and relative paths.
+- [ ] I have completed the knowledge checks.
+
+::: {.module-celebration}
+
+## Congratulations! You've finished Module 00!
+
+You have accomplished something important.
+
+You now have a fully prepared coding workspace,
+the tools you need to build websites, and the
+foundational computer skills that will help you
+throughout this course.
+
+Think about everything you have learned since
+opening the first lesson.
+
+You are officially ready to start learning
+web development!
+
+In Module 01, we will explore how websites work
+and begin writing our very first HTML webpage.
+
+I'm so proud of you for making it this far!
+
+Love,
+
+Emma
+
+:::
+
+```{=html}
+<div class="lesson-completion"
+     data-lesson-id="00-04">
+
+  <h3>Ready to finish Module 00?</h3>
+
+  <p>
+    Mark this lesson as complete to save your
+    progress and celebrate finishing your
+    introductory module.
+  </p>
+
+  <button type="button" class="complete-lesson">
+    Mark lesson as complete
+  </button>
+
+  <p class="completion-message"
+     aria-live="polite"></p>
+
+</div>
+
+<script src="../../scripts/quizzes.js"></script>
+<script src="../../scripts/progress.js"></script>
+<script src="../../scripts/sidebar.js"></script>
+```

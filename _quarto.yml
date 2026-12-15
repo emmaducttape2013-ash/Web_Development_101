@@ -1,0 +1,58 @@
+project:
+  type: website
+  resources:
+    - scripts/
+
+website:
+  title: "Web Development 101"
+  page-navigation: true
+
+  navbar:
+    background: "#294B40"
+    foreground: "#FFFFFF"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About the Course
+      - href: lessons/module-00/lesson-01.qmd
+        text: Lessons
+      - href: playground.qmd
+        text: Playground
+
+  sidebar:
+    - id: lessons
+      title: "Course Lessons"
+      style: docked
+      background: "#E8EDE3"
+      foreground: "#294B40"
+      collapse-level: 1
+      search: true
+
+      contents:
+        - section: "Module 00 — Before We Begin"
+          contents:
+            - href: lessons/module-00/lesson-01.qmd
+              text: "0.1 Welcome to the Course"
+            - href: lessons/module-00/lesson-02.qmd
+              text: "0.2 Getting Your Computer Ready"
+            - href: lessons/module-00/lesson-03.qmd
+              text: "0.3 Installing Your Coding Tools"
+            - href: lessons/module-00/lesson-04.qmd
+              text: "0.4 Your Coding Workspace"
+
+  page-footer:
+    center: "Made with love, by Emma ♡"
+    background: "#294B40"
+    foreground: "#FFFFFF"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    smooth-scroll: true
+    code-copy: true
+
+
+

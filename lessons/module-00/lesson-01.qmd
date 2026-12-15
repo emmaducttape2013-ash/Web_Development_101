@@ -1,0 +1,200 @@
+---
+title: "Welcome to the Course!"
+subtitle: "Module 00 · Lesson 01"
+sidebar: lessons
+toc: true
+---
+
+::: {.lesson-meta}
+Estimated time: 10–15 minutes | No coding required
+:::
+
+Welcome to Web Development 101!
+
+This course is designed for anyone who wants to learn
+how to build websites, even if they have never written
+a single line of code.
+
+You don't need to be good at math, understand complicated
+computer terminology, or have any previous programming
+experience.
+
+All you need is a computer, a little curiosity, and a
+willingness to try something new.
+
+::: {.learning-objectives}
+
+## What you'll learn
+
+By the end of this lesson, you will understand:
+
+- How this course is organized.
+- What tools you will need.
+- What you will learn throughout the course.
+- How to get help when you are stuck.
+
+:::
+
+## How this course works
+
+This course is divided into nine modules, beginning
+with Module 00.
+
+Each module introduces a new set of skills and builds
+on what you learned in previous lessons.
+
+You can work through the lessons at your own pace.
+There are no deadlines or grades.
+
+## What will I need?
+
+For now, all you need is:
+
+- A Windows computer.
+- An internet connection.
+- A web browser, such as Chrome or Microsoft Edge.
+
+We will install any additional software together
+in later lessons.
+
+## What will I learn?
+
+Throughout this course, you will learn four main
+website development languages and formats.
+
+| Language or format | What it does |
+|---|---|
+| HTML | Creates the structure of a webpage. |
+| CSS | Controls how a webpage looks. |
+| Markdown | Makes writing formatted content easier. |
+| YAML | Helps configure website settings. |
+
+You will also learn how to use Quarto to bring
+everything together into a complete website.
+
+::: {.callout-tip title="Remember"}
+You do not need to memorize everything!
+
+Even experienced website developers regularly look
+up code examples and refer to documentation.
+:::
+
+## What if I get stuck?
+
+Getting stuck is a normal part of learning.
+
+If something does not work, try reading the
+instructions again and comparing your work to the
+examples.
+
+You can also take a screenshot of the problem and
+send it to Emma.
+
+On Windows, press **Windows + Shift + S** to open
+the screen capture tool.
+
+```{=html}
+<div class="lesson-quiz">
+
+  <div class="quiz-header">
+    <h3>Knowledge Check</h3>
+  </div>
+
+  <div class="quiz-body">
+
+    <fieldset class="quiz-question">
+
+      <legend>
+        Do you need previous coding experience
+        to complete this course?
+      </legend>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="welcome-q1"
+               value="a"
+               data-feedback="This course is designed for complete beginners.">
+        Yes, I need to know how to code.
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="welcome-q1"
+               value="b"
+               data-correct="true"
+               data-feedback="Exactly! We will learn everything from the beginning.">
+        No, I can start with no experience.
+      </label>
+
+      <label class="quiz-option">
+        <input type="radio"
+               name="welcome-q1"
+               value="c"
+               data-feedback="You do not need to learn Python for this course.">
+        I need to learn Python first.
+      </label>
+
+    </fieldset>
+
+    <button type="button" class="check-answer">
+      Check answer
+    </button>
+
+    <button type="button" class="reset-quiz">
+      Try again
+    </button>
+
+    <div class="quiz-feedback"
+         aria-live="polite"
+         hidden></div>
+
+  </div>
+
+</div>
+
+<script src="../../scripts/quizzes.js"></script>
+```
+
+::: {.lesson-summary}
+
+## Lesson summary
+
+- This course is designed for absolute beginners.
+- You can work at your own pace.
+- Making mistakes is part of learning.
+- You do not need to memorize every piece of code.
+
+:::
+
+## Before moving on
+
+- [ ] I understand how the course is organized.
+- [ ] I know what equipment I need.
+- [ ] I know how to ask for help.
+- [ ] I am ready to get started!
+
+```{=html}
+<div class="lesson-completion"
+     data-lesson-id="00-01">
+
+  <h3>Ready to move on?</h3>
+
+  <p>
+    Once you feel comfortable with everything
+    covered in this lesson, mark it as complete.
+  </p>
+
+  <button type="button" class="complete-lesson">
+    Mark lesson as complete
+  </button>
+
+  <p class="completion-message"
+     aria-live="polite"></p>
+
+</div>
+
+<script src="../../scripts/progress.js"></script>
+```
+
+<script src="../../scripts/progress.js"></script>
+<script src="../../scripts/sidebar.js"></script>
